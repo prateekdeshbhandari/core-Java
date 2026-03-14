@@ -1,12 +1,13 @@
-class Ant{
-    String type;
+class Ant {
+    String species;
     String color;
-    int legs;
-
-    Ant(String type,String color,int legs){
-        this.type=type;
-        this.color=color;
-        this.legs=legs;
-        System.out.println("Ant type :"+type+" color :"+color+" legs :"+legs);
+    double size;
+    Ant() {
+		
+	}
+    Ant(String species, String color, double size) {
+        this.species = species;
+        this.color = color;
+        this.size = size;
     }
 }

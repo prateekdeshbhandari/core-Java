@@ -1,15 +1,11 @@
-class Helmet{
-
-String brand;
-String color;
-double price;
-
-Helmet(String brand,String color,double price){
-
-this.brand=brand;
-this.color=color;
-this.price=price;
-
-System.out.println("Helmet :"+brand+" "+color+" "+price);
-}
+class Helmet {
+    String brand;
+    String size;
+    String color;
+    Helmet() {}
+    Helmet(String brand, String size, String color) {
+        this.brand = brand;
+        this.size = size;
+        this.color = color;
+    }
 }

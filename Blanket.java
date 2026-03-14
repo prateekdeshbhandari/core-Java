@@ -1,21 +1,17 @@
-class Blanket{
-
-String brand;
-String color;
-String material;
-int size;
-double price;
-boolean warm;
-
-Blanket(String brand,String color,String material,int size,double price,boolean warm){
-
-this.brand=brand;
-this.color=color;
-this.material=material;
-this.size=size;
-this.price=price;
-this.warm=warm;
-
-System.out.println("Blanket :"+brand+" "+color+" "+material+" "+size+" "+price+" "+warm);
-}
+class Blanket {
+    String brand;
+    String color;
+    String material;
+    double length;
+    double width;
+    double weight;
+    Blanket() {}
+    Blanket(String brand, String color, String material, double length, double width, double weight) {
+        this.brand = brand;
+        this.color = color;
+        this.material = material;
+        this.length = length;
+        this.width = width;
+        this.weight = weight;
+    }
 }

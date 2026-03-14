@@ -1,49 +1,50 @@
-class Necklace{
+class Necklace {
+    String material;
+    String style;
+    String gemstone;
+    double chainLength; // in inches
+    double weight; // in grams
+    String claspType;
+    double price;
+    String brand;
+    boolean isEngraved;
+    boolean isAdjustable;
+    boolean hasPendant;
+    int karat; // 0 if not gold
+    String finish;
+    String origin;
+    int warrantyYears;
+    String targetGender;
+    String collectionName;
+    int stockQuantity;
+    String chainType;
+    String color;
 
-String brand;
-String color;
-String material;
-double price;
-double weight;
-int length;
-boolean adjustable;
-String type;
-String gender;
-String country;
-String design;
-String pattern;
-String finish;
-String gemstone;
-String clasp;
-int warranty;
-boolean waterproof;
-String style;
-String occasion;
-String packaging;
+    Necklace() {}
 
-Necklace(String brand,String color,String material,double price,double weight,int length,boolean adjustable,String type,String gender,String country,String design,String pattern,String finish,String gemstone,String clasp,int warranty,boolean waterproof,String style,String occasion,String packaging){
-
-this.brand=brand;
-this.color=color;
-this.material=material;
-this.price=price;
-this.weight=weight;
-this.length=length;
-this.adjustable=adjustable;
-this.type=type;
-this.gender=gender;
-this.country=country;
-this.design=design;
-this.pattern=pattern;
-this.finish=finish;
-this.gemstone=gemstone;
-this.clasp=clasp;
-this.warranty=warranty;
-this.waterproof=waterproof;
-this.style=style;
-this.occasion=occasion;
-this.packaging=packaging;
-System.out.println("Necklace : "+brand+" "+color+" "+material+" "+price+" "+weight+" "+length+" "+adjustable+" "+type+" "+gender+" "+country+" "+design+" "+pattern+" "+finish+" "+gemstone+" "+clasp+" "+warranty+" "+waterproof+" "+style+" "+occasion+" "+packaging);
-}
-
+    Necklace(String material, String style, String gemstone, double chainLength, double weight, 
+             String claspType, double price, String brand, boolean isEngraved, boolean isAdjustable, 
+             boolean hasPendant, int karat, String finish, String origin, int warrantyYears, 
+             String targetGender, String collectionName, int stockQuantity, String chainType, String color) {
+        this.material = material;
+        this.style = style;
+        this.gemstone = gemstone;
+        this.chainLength = chainLength;
+        this.weight = weight;
+        this.claspType = claspType;
+        this.price = price;
+        this.brand = brand;
+        this.isEngraved = isEngraved;
+        this.isAdjustable = isAdjustable;
+        this.hasPendant = hasPendant;
+        this.karat = karat;
+        this.finish = finish;
+        this.origin = origin;
+        this.warrantyYears = warrantyYears;
+        this.targetGender = targetGender;
+        this.collectionName = collectionName;
+        this.stockQuantity = stockQuantity;
+        this.chainType = chainType;
+        this.color = color;
+    }
 }

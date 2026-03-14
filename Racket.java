@@ -1,30 +1,28 @@
-class Racket{
+class Racket {
+    String brand;
+    String model;
+    int weight; // in grams
+    int headSize; // in sq inches
+    String stringPattern;
+    int gripSize;
+    String balance;
+    int stiffness;
+    double length; // in inches
+    String color;
 
-String brand;
-String type;
-double weight;
-String color;
-int length;
-int gripSize;
-double price;
-String material;
-boolean cover;
-int tension;
+    Racket() {}
 
-Racket(String brand,String type,double weight,String color,int length,int gripSize,double price,String material,boolean cover,int tension){
-
-this.brand=brand;
-this.type=type;
-this.weight=weight;
-this.color=color;
-this.length=length;
-this.gripSize=gripSize;
-this.price=price;
-this.material=material;
-this.cover=cover;
-this.tension=tension;
-
-System.out.println("Racket :"+brand+" "+type+" "+weight+" "+color+" "+length+" "+gripSize+" "+price+" "+material+" "+cover+" "+tension);
-
-}
+    Racket(String brand, String model, int weight, int headSize, String stringPattern, 
+           int gripSize, String balance, int stiffness, double length, String color) {
+        this.brand = brand;
+        this.model = model;
+        this.weight = weight;
+        this.headSize = headSize;
+        this.stringPattern = stringPattern;
+        this.gripSize = gripSize;
+        this.balance = balance;
+        this.stiffness = stiffness;
+        this.length = length;
+        this.color = color;
+    }
 }
