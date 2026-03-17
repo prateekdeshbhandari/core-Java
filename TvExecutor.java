@@ -1,6 +1,6 @@
 class TvExecutor {
 	public static void main(String[] args) {
-
+/*
 		Channel channel1 = new Channel();
 		channel1.channelId = 1;
 		channel1.channelName = "Star Sports";
@@ -299,7 +299,90 @@ class TvExecutor {
 		tv20.channels = 520;
 		tv20.price = 68000.0;
 		tv20.channel = channel20;
+		tv20.getTvDetails(); */
+		
+
+		Channel channel1 = new Channel(1, "Star Sports", "Sports", "Hindi", true);
+		Tv tv1 = new Tv(1, "Samsung", "55 inch", 500, 75000.0, channel1);
+		tv1.getTvDetails();
+
+		Channel channel2 = new Channel(2, "Sony LIV", "Entertainment", "English", true);
+		Tv tv2 = new Tv(2, "LG", "43 inch", 300, 55000.0, channel2);
+		tv2.getTvDetails();
+
+		Channel channel3 = new Channel(3, "Zee TV", "Drama", "Hindi", true);
+		Tv tv3 = new Tv(3, "Sony", "65 inch", 600, 110000.0, channel3);
+		tv3.getTvDetails();
+
+		Channel channel4 = new Channel(4, "Sun TV", "Regional", "Tamil", true);
+		Tv tv4 = new Tv(4, "OnePlus", "50 inch", 400, 65000.0, channel4);
+		tv4.getTvDetails();
+
+		Channel channel5 = new Channel(5, "Discovery", "Documentary", "English", true);
+		Tv tv5 = new Tv(5, "MI", "32 inch", 200, 22000.0, channel5);
+		tv5.getTvDetails();
+
+		Channel channel6 = new Channel(6, "Colors", "Reality", "Hindi", false);
+		Tv tv6 = new Tv(6, "TCL", "40 inch", 350, 35000.0, channel6);
+		tv6.getTvDetails();
+
+		Channel channel7 = new Channel(7, "CNN", "News", "English", true);
+		Tv tv7 = new Tv(7, "Panasonic", "49 inch", 450, 52000.0, channel7);
+		tv7.getTvDetails();
+
+		Channel channel8 = new Channel(8, "Aaj Tak", "News", "Hindi", false);
+		Tv tv8 = new Tv(8, "Vu", "58 inch", 700, 80000.0, channel8);
+		tv8.getTvDetails();
+
+		Channel channel9 = new Channel(9, "National Geographic", "Science", "English", true);
+		Tv tv9 = new Tv(9, "Hisense", "75 inch", 800, 145000.0, channel9);
+		tv9.getTvDetails();
+
+		Channel channel10 = new Channel(10, "MTV", "Music", "English", false);
+		Tv tv10 = new Tv(10, "Toshiba", "32 inch", 180, 18000.0, channel10);
+		tv10.getTvDetails();
+
+		Channel channel11 = new Channel(11, "ESPN", "Sports", "English", true);
+		Tv tv11 = new Tv(11, "Samsung", "43 inch", 400, 48000.0, channel11);
+		tv11.getTvDetails();
+
+		Channel channel12 = new Channel(12, "HBO", "Movies", "English", true);
+		Tv tv12 = new Tv(12, "LG", "55 inch", 550, 85000.0, channel12);
+		tv12.getTvDetails();
+
+		Channel channel13 = new Channel(13, "Nick", "Kids", "Hindi", false);
+		Tv tv13 = new Tv(13, "Sony", "43 inch", 380, 60000.0, channel13);
+		tv13.getTvDetails();
+
+		Channel channel14 = new Channel(14, "History TV18", "History", "English", true);
+		Tv tv14 = new Tv(14, "OnePlus", "65 inch", 700, 120000.0, channel14);
+		tv14.getTvDetails();
+
+		Channel channel15 = new Channel(15, "Star Plus", "Drama", "Hindi", true);
+		Tv tv15 = new Tv(15, "MI", "43 inch", 300, 32000.0, channel15);
+		tv15.getTvDetails();
+
+		Channel channel16 = new Channel(16, "Animal Planet", "Nature", "English", true);
+		Tv tv16 = new Tv(16, "TCL", "55 inch", 500, 72000.0, channel16);
+		tv16.getTvDetails();
+
+		Channel channel17 = new Channel(17, "Pogo", "Kids", "Hindi", false);
+		Tv tv17 = new Tv(17, "Panasonic", "32 inch", 250, 25000.0, channel17);
+		tv17.getTvDetails();
+
+		Channel channel18 = new Channel(18, "NDTV", "News", "English", true);
+		Tv tv18 = new Tv(18, "Vu", "43 inch", 420, 45000.0, channel18);
+		tv18.getTvDetails();
+
+		Channel channel19 = new Channel(19, "ETV Kannada", "Regional", "Kannada", false);
+		Tv tv19 = new Tv(19, "Hisense", "50 inch", 460, 58000.0, channel19);
+		tv19.getTvDetails();
+
+		Channel channel20 = new Channel(20, "Vijay TV", "Entertainment", "Tamil", true);
+		Tv tv20 = new Tv(20, "Toshiba", "55 inch", 520, 68000.0, channel20);
 		tv20.getTvDetails();
+
+
 
 	}
 }

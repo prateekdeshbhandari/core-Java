@@ -1,6 +1,6 @@
 class TourismAngadiExecutor {
 	public static void main(String[] args) {
-
+/*
 		Package package1 = new Package();
 		package1.packageId = 1;
 		package1.packageName = "Coorg Weekend";
@@ -299,7 +299,88 @@ class TourismAngadiExecutor {
 		tourismAngadi20.toursOffered = 300;
 		tourismAngadi20.isGovtApproved = true;
 		tourismAngadi20.package = package20;
+		tourismAngadi20.getTourismAngadiDetails(); */
+
+		Package package1 = new Package(1, "Coorg Weekend", "Coorg", 8500.0, 3);
+		TourismAngadi tourismAngadi1 = new TourismAngadi(1, "Karnataka Tourism", "Bangalore", 50, true, package1);
+		tourismAngadi1.getTourismAngadiDetails();
+
+		Package package2 = new Package(2, "Alleppey Backwaters", "Alleppey", 12000.0, 4);
+		TourismAngadi tourismAngadi2 = new TourismAngadi(2, "Kerala Tourism", "Kochi", 60, true, package2);
+		tourismAngadi2.getTourismAngadiDetails();
+
+		Package package3 = new Package(3, "Royal Rajasthan Tour", "Jaipur Udaipur", 22000.0, 7);
+		TourismAngadi tourismAngadi3 = new TourismAngadi(3, "Rajasthan Tourism", "Jaipur", 45, true, package3);
+		tourismAngadi3.getTourismAngadiDetails();
+
+		Package package4 = new Package(4, "Goa Beach Holiday", "Goa", 9000.0, 3);
+		TourismAngadi tourismAngadi4 = new TourismAngadi(4, "Goa Tourism", "Panaji", 40, true, package4);
+		tourismAngadi4.getTourismAngadiDetails();
+
+		Package package5 = new Package(5, "Manali Snow Trip", "Manali", 15000.0, 5);
+		TourismAngadi tourismAngadi5 = new TourismAngadi(5, "Himachal Tourism", "Shimla", 55, true, package5);
+		tourismAngadi5.getTourismAngadiDetails();
+
+		Package package6 = new Package(6, "Char Dham Yatra", "Badrinath Kedarnath", 25000.0, 10);
+		TourismAngadi tourismAngadi6 = new TourismAngadi(6, "Uttarakhand Tourism", "Dehradun", 48, true, package6);
+		tourismAngadi6.getTourismAngadiDetails();
+
+		Package package7 = new Package(7, "Temple Tour", "Madurai Rameswaram", 11000.0, 4);
+		TourismAngadi tourismAngadi7 = new TourismAngadi(7, "Tamil Nadu Tourism", "Chennai", 42, true, package7);
+		tourismAngadi7.getTourismAngadiDetails();
+
+		Package package8 = new Package(8, "Andaman Island Package", "Andaman", 30000.0, 6);
+		TourismAngadi tourismAngadi8 = new TourismAngadi(8, "Andaman Tourism", "Port Blair", 35, true, package8);
+		tourismAngadi8.getTourismAngadiDetails();
+
+		Package package9 = new Package(9, "Gangtok Darjeeling Tour", "Gangtok", 18000.0, 5);
+		TourismAngadi tourismAngadi9 = new TourismAngadi(9, "Sikkim Tourism", "Gangtok", 30, true, package9);
+		tourismAngadi9.getTourismAngadiDetails();
+
+		Package package10 = new Package(10, "Ajanta Ellora Trip", "Aurangabad", 10000.0, 3);
+		TourismAngadi tourismAngadi10 = new TourismAngadi(10, "Maharashtra Tourism", "Mumbai", 38, true, package10);
+		tourismAngadi10.getTourismAngadiDetails();
+
+		Package package11 = new Package(11, "Europe Grand Tour", "Paris London Rome", 150000.0, 14);
+		TourismAngadi tourismAngadi11 = new TourismAngadi(11, "Cox and Kings", "Mumbai", 200, true, package11);
+		tourismAngadi11.getTourismAngadiDetails();
+
+		Package package12 = new Package(12, "Singapore Bali Package", "Singapore Bali", 80000.0, 7);
+		TourismAngadi tourismAngadi12 = new TourismAngadi(12, "Thomas Cook India", "Delhi", 180, true, package12);
+		tourismAngadi12.getTourismAngadiDetails();
+
+		Package package13 = new Package(13, "Maldives Luxury", "Maldives", 120000.0, 5);
+		TourismAngadi tourismAngadi13 = new TourismAngadi(13, "MakeMyTrip Holidays", "Gurgaon", 500, true, package13);
+		tourismAngadi13.getTourismAngadiDetails();
+
+		Package package14 = new Package(14, "Dubai Shopping Tour", "Dubai", 70000.0, 6);
+		TourismAngadi tourismAngadi14 = new TourismAngadi(14, "Yatra Holidays", "Gurgaon", 400, true, package14);
+		tourismAngadi14.getTourismAngadiDetails();
+
+		Package package15 = new Package(15, "Thailand Bangkok Tour", "Bangkok Phuket", 65000.0, 7);
+		TourismAngadi tourismAngadi15 = new TourismAngadi(15, "EaseMyTrip", "Delhi", 350, true, package15);
+		tourismAngadi15.getTourismAngadiDetails();
+
+		Package package16 = new Package(16, "Switzerland Alps", "Zurich Interlaken", 200000.0, 10);
+		TourismAngadi tourismAngadi16 = new TourismAngadi(16, "Kesari Tours", "Pune", 120, true, package16);
+		tourismAngadi16.getTourismAngadiDetails();
+
+		Package package17 = new Package(17, "Japan Cherry Blossom", "Tokyo Kyoto", 175000.0, 9);
+		TourismAngadi tourismAngadi17 = new TourismAngadi(17, "SOTC Travel", "Mumbai", 160, true, package17);
+		tourismAngadi17.getTourismAngadiDetails();
+
+		Package package18 = new Package(18, "Kashmir Paradise", "Srinagar Gulmarg", 35000.0, 5);
+		TourismAngadi tourismAngadi18 = new TourismAngadi(18, "Club Mahindra", "Mumbai", 90, true, package18);
+		tourismAngadi18.getTourismAngadiDetails();
+
+		Package package19 = new Package(19, "Australia New Zealand", "Sydney Auckland", 220000.0, 12);
+		TourismAngadi tourismAngadi19 = new TourismAngadi(19, "Veena World", "Pune", 140, true, package19);
+		tourismAngadi19.getTourismAngadiDetails();
+
+		Package package20 = new Package(20, "Sri Lanka Tour", "Colombo Kandy", 45000.0, 5);
+		TourismAngadi tourismAngadi20 = new TourismAngadi(20, "IndiGo Holidays", "Gurgaon", 300, true, package20);
 		tourismAngadi20.getTourismAngadiDetails();
+
 
 	}
 }

@@ -1,6 +1,6 @@
 class CafeCoffeeDayExecutor {
 	public static void main(String[] args) {
-
+/*
 		Coffee coffee1 = new Coffee();
 		coffee1.coffeeId = 1;
 		coffee1.coffeeName = "Cappuccino";
@@ -299,7 +299,88 @@ class CafeCoffeeDayExecutor {
 		cafeCoffeeDay20.seatingCapacity = 72;
 		cafeCoffeeDay20.hasWifi = true;
 		cafeCoffeeDay20.coffee = coffee20;
+		cafeCoffeeDay20.getCafeCoffeeDayDetails(); */
+
+		Coffee coffee1 = new Coffee(1, "Cappuccino", "Espresso Based", 180.0, true);
+		CafeCoffeeDay cafeCoffeeDay1 = new CafeCoffeeDay(1, "CCD Indiranagar", "Bangalore", 40, true, coffee1);
+		cafeCoffeeDay1.getCafeCoffeeDayDetails();
+
+		Coffee coffee2 = new Coffee(2, "Cold Coffee", "Cold Brew", 200.0, false);
+		CafeCoffeeDay cafeCoffeeDay2 = new CafeCoffeeDay(2, "CCD MG Road", "Bangalore", 60, true, coffee2);
+		cafeCoffeeDay2.getCafeCoffeeDayDetails();
+
+		Coffee coffee3 = new Coffee(3, "Cafe Latte", "Espresso Based", 190.0, true);
+		CafeCoffeeDay cafeCoffeeDay3 = new CafeCoffeeDay(3, "CCD Bandra", "Mumbai", 50, true, coffee3);
+		cafeCoffeeDay3.getCafeCoffeeDayDetails();
+
+		Coffee coffee4 = new Coffee(4, "Americano", "Espresso Based", 160.0, true);
+		CafeCoffeeDay cafeCoffeeDay4 = new CafeCoffeeDay(4, "CCD Connaught Place", "Delhi", 70, true, coffee4);
+		cafeCoffeeDay4.getCafeCoffeeDayDetails();
+
+		Coffee coffee5 = new Coffee(5, "Mocha", "Espresso Based", 210.0, true);
+		CafeCoffeeDay cafeCoffeeDay5 = new CafeCoffeeDay(5, "CCD Anna Nagar", "Chennai", 45, true, coffee5);
+		cafeCoffeeDay5.getCafeCoffeeDayDetails();
+
+		Coffee coffee6 = new Coffee(6, "Frappe", "Blended", 220.0, false);
+		CafeCoffeeDay cafeCoffeeDay6 = new CafeCoffeeDay(6, "CCD Banjara Hills", "Hyderabad", 55, true, coffee6);
+		cafeCoffeeDay6.getCafeCoffeeDayDetails();
+
+		Coffee coffee7 = new Coffee(7, "Flat White", "Espresso Based", 195.0, true);
+		CafeCoffeeDay cafeCoffeeDay7 = new CafeCoffeeDay(7, "CCD Koregaon Park", "Pune", 65, true, coffee7);
+		cafeCoffeeDay7.getCafeCoffeeDayDetails();
+
+		Coffee coffee8 = new Coffee(8, "Macchiato", "Espresso Based", 175.0, true);
+		CafeCoffeeDay cafeCoffeeDay8 = new CafeCoffeeDay(8, "CCD Park Street", "Kolkata", 48, true, coffee8);
+		cafeCoffeeDay8.getCafeCoffeeDayDetails();
+
+		Coffee coffee9 = new Coffee(9, "Cold Foam", "Cold Brew", 215.0, false);
+		CafeCoffeeDay cafeCoffeeDay9 = new CafeCoffeeDay(9, "CCD CG Road", "Ahmedabad", 42, true, coffee9);
+		cafeCoffeeDay9.getCafeCoffeeDayDetails();
+
+		Coffee coffee10 = new Coffee(10, "Espresso", "Pure Espresso", 140.0, true);
+		CafeCoffeeDay cafeCoffeeDay10 = new CafeCoffeeDay(10, "CCD FC Road", "Pune", 58, true, coffee10);
+		cafeCoffeeDay10.getCafeCoffeeDayDetails();
+
+		Coffee coffee11 = new Coffee(11, "Irish Coffee", "Special", 250.0, true);
+		CafeCoffeeDay cafeCoffeeDay11 = new CafeCoffeeDay(11, "CCD Jubilee Hills", "Hyderabad", 52, true, coffee11);
+		cafeCoffeeDay11.getCafeCoffeeDayDetails();
+
+		Coffee coffee12 = new Coffee(12, "Caramel Latte", "Espresso Based", 230.0, true);
+		CafeCoffeeDay cafeCoffeeDay12 = new CafeCoffeeDay(12, "CCD Salt Lake", "Kolkata", 38, true, coffee12);
+		cafeCoffeeDay12.getCafeCoffeeDayDetails();
+
+		Coffee coffee13 = new Coffee(13, "Hazelnut Coffee", "Flavored", 240.0, true);
+		CafeCoffeeDay cafeCoffeeDay13 = new CafeCoffeeDay(13, "CCD Whitefield", "Bangalore", 62, true, coffee13);
+		cafeCoffeeDay13.getCafeCoffeeDayDetails();
+
+		Coffee coffee14 = new Coffee(14, "Iced Latte", "Cold Brew", 205.0, false);
+		CafeCoffeeDay cafeCoffeeDay14 = new CafeCoffeeDay(14, "CCD Powai", "Mumbai", 56, true, coffee14);
+		cafeCoffeeDay14.getCafeCoffeeDayDetails();
+
+		Coffee coffee15 = new Coffee(15, "Black Coffee", "Filter", 120.0, true);
+		CafeCoffeeDay cafeCoffeeDay15 = new CafeCoffeeDay(15, "CCD T Nagar", "Chennai", 44, true, coffee15);
+		cafeCoffeeDay15.getCafeCoffeeDayDetails();
+
+		Coffee coffee16 = new Coffee(16, "Vienna Coffee", "Special", 260.0, true);
+		CafeCoffeeDay cafeCoffeeDay16 = new CafeCoffeeDay(16, "CCD Viman Nagar", "Pune", 46, true, coffee16);
+		cafeCoffeeDay16.getCafeCoffeeDayDetails();
+
+		Coffee coffee17 = new Coffee(17, "Affogato", "Dessert Coffee", 280.0, true);
+		CafeCoffeeDay cafeCoffeeDay17 = new CafeCoffeeDay(17, "CCD Gachibowli", "Hyderabad", 68, true, coffee17);
+		cafeCoffeeDay17.getCafeCoffeeDayDetails();
+
+		Coffee coffee18 = new Coffee(18, "Turkish Coffee", "Traditional", 150.0, true);
+		CafeCoffeeDay cafeCoffeeDay18 = new CafeCoffeeDay(18, "CCD Karol Bagh", "Delhi", 50, true, coffee18);
+		cafeCoffeeDay18.getCafeCoffeeDayDetails();
+
+		Coffee coffee19 = new Coffee(19, "Coconut Cold Coffee", "Seasonal", 225.0, false);
+		CafeCoffeeDay cafeCoffeeDay19 = new CafeCoffeeDay(19, "CCD Andheri", "Mumbai", 54, true, coffee19);
+		cafeCoffeeDay19.getCafeCoffeeDayDetails();
+
+		Coffee coffee20 = new Coffee(20, "Pumpkin Spice Latte", "Seasonal", 270.0, true);
+		CafeCoffeeDay cafeCoffeeDay20 = new CafeCoffeeDay(20, "CCD Electronic City", "Bangalore", 72, true, coffee20);
 		cafeCoffeeDay20.getCafeCoffeeDayDetails();
+
 
 	}
 }

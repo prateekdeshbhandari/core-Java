@@ -1,6 +1,6 @@
 class MallExecutor {
 	public static void main(String[] args) {
-
+/*
 		Shop shop1 = new Shop();
 		shop1.shopId = 1;
 		shop1.shopName = "Nike Store";
@@ -300,6 +300,87 @@ class MallExecutor {
 		mall20.parkingAvailable = true;
 		mall20.shop = shop20;
 		mall20.getMallDetails();
+ */
+ 
 
+		Shop shop1 = new Shop(1, "Nike Store", "Sports", 10, true);
+		Mall mall1 = new Mall(1, "Orion Mall", "Bangalore", 6, true, shop1);
+		mall1.getMallDetails();
+
+		Shop shop2 = new Shop(2, "Zara", "Fashion", 15, true);
+		Mall mall2 = new Mall(2, "Phoenix Marketcity", "Mumbai", 5, true, shop2);
+		mall2.getMallDetails();
+
+		Shop shop3 = new Shop(3, "Apple Store", "Electronics", 20, true);
+		Mall mall3 = new Mall(3, "DLF Mall of India", "Noida", 7, true, shop3);
+		mall3.getMallDetails();
+
+		Shop shop4 = new Shop(4, "McDonald's", "Food Court", 25, true);
+		Mall mall4 = new Mall(4, "Ambience Mall", "Gurgaon", 4, true, shop4);
+		mall4.getMallDetails();
+
+		Shop shop5 = new Shop(5, "H&M", "Clothing", 18, true);
+		Mall mall5 = new Mall(5, "Select Citywalk", "Delhi", 4, true, shop5);
+		mall5.getMallDetails();
+
+		Shop shop6 = new Shop(6, "Croma", "Electronics", 22, true);
+		Mall mall6 = new Mall(6, "Nexus Mall", "Hyderabad", 5, true, shop6);
+		mall6.getMallDetails();
+
+		Shop shop7 = new Shop(7, "KFC", "Food Court", 30, true);
+		Mall mall7 = new Mall(7, "Express Avenue", "Chennai", 4, true, shop7);
+		mall7.getMallDetails();
+
+		Shop shop8 = new Shop(8, "Adidas", "Sports", 12, true);
+		Mall mall8 = new Mall(8, "Quest Mall", "Kolkata", 6, true, shop8);
+		mall8.getMallDetails();
+
+		Shop shop9 = new Shop(9, "Starbucks", "Cafe", 8, true);
+		Mall mall9 = new Mall(9, "Lulu Mall", "Kochi", 6, true, shop9);
+		mall9.getMallDetails();
+
+		Shop shop10 = new Shop(10, "Pantaloons", "Clothing", 35, true);
+		Mall mall10 = new Mall(10, "Mantri Square", "Bangalore", 6, true, shop10);
+		mall10.getMallDetails();
+
+		Shop shop11 = new Shop(11, "Swarovski", "Jewellery", 7, true);
+		Mall mall11 = new Mall(11, "Inorbit Mall", "Pune", 3, true, shop11);
+		mall11.getMallDetails();
+
+		Shop shop12 = new Shop(12, "BookMark", "Books", 6, false);
+		Mall mall12 = new Mall(12, "VR Chennai", "Chennai", 5, true, shop12);
+		mall12.getMallDetails();
+
+		Shop shop13 = new Shop(13, "PVR Cinemas", "Entertainment", 50, true);
+		Mall mall13 = new Mall(13, "Pacific Mall", "Delhi", 5, true, shop13);
+		mall13.getMallDetails();
+
+		Shop shop14 = new Shop(14, "Samsung SmartCafe", "Electronics", 14, true);
+		Mall mall14 = new Mall(14, "Brookefields Mall", "Bangalore", 4, true, shop14);
+		mall14.getMallDetails();
+
+		Shop shop15 = new Shop(15, "The Body Shop", "Beauty", 9, true);
+		Mall mall15 = new Mall(15, "Seawoods Grand Central", "Navi Mumbai", 5, true, shop15);
+		mall15.getMallDetails();
+
+		Shop shop16 = new Shop(16, "Hamleys", "Toys", 16, true);
+		Mall mall16 = new Mall(16, "R City Mall", "Mumbai", 4, true, shop16);
+		mall16.getMallDetails();
+
+		Shop shop17 = new Shop(17, "Subway", "Food Court", 11, true);
+		Mall mall17 = new Mall(17, "Prestige Forum", "Mysore", 3, false, shop17);
+		mall17.getMallDetails();
+
+		Shop shop18 = new Shop(18, "Marks and Spencer", "Clothing", 28, true);
+		Mall mall18 = new Mall(18, "Sigma Mall", "Bangalore", 4, true, shop18);
+		mall18.getMallDetails();
+
+		Shop shop19 = new Shop(19, "Gym Nation", "Fitness", 20, true);
+		Mall mall19 = new Mall(19, "Grand Venice Mall", "Greater Noida", 3, true, shop19);
+		mall19.getMallDetails();
+
+		Shop shop20 = new Shop(20, "Crossword", "Books", 8, true);
+		Mall mall20 = new Mall(20, "Elante Mall", "Chandigarh", 5, true, shop20);
+		mall20.getMallDetails();
 	}
 }

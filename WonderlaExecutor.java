@@ -1,6 +1,6 @@
 class WonderlaExecutor {
 	public static void main(String[] args) {
-
+/*
 		LazyPool pool1 = new LazyPool();
 		pool1.poolId = 1;
 		pool1.poolName = "Wave Rider";
@@ -299,7 +299,88 @@ class WonderlaExecutor {
 		wonderla20.totalRides = 24;
 		wonderla20.ticketPrice = 620.0;
 		wonderla20.lazyPool = pool20;
+		wonderla20.getWonderlaDetails(); */ 
+		
+		LazyPool lazyPool1 = new LazyPool(1, "Wave Rider", "Wave Pool", 50.0, false);
+		Wonderla wonderla1 = new Wonderla(1, "Wonderla Bangalore", "Bangalore", 60, 1100.0, lazyPool1);
+		wonderla1.getWonderlaDetails();
+
+		LazyPool lazyPool2 = new LazyPool(2, "Lazy River", "Lazy Pool", 120.0, false);
+		Wonderla wonderla2 = new Wonderla(2, "Wonderla Hyderabad", "Hyderabad", 55, 1050.0, lazyPool2);
+		wonderla2.getWonderlaDetails();
+
+		LazyPool lazyPool3 = new LazyPool(3, "Splash Zone", "Splash Pool", 30.0, false);
+		Wonderla wonderla3 = new Wonderla(3, "Wonderla Kochi", "Kochi", 45, 950.0, lazyPool3);
+		wonderla3.getWonderlaDetails();
+
+		LazyPool lazyPool4 = new LazyPool(4, "Rain Disco", "Dance Pool", 25.0, false);
+		Wonderla wonderla4 = new Wonderla(4, "Aquatica Kolkata", "Kolkata", 40, 900.0, lazyPool4);
+		wonderla4.getWonderlaDetails();
+
+		LazyPool lazyPool5 = new LazyPool(5, "Typhoon Lagoon", "Wave Pool", 80.0, true);
+		Wonderla wonderla5 = new Wonderla(5, "Imagicaa Mumbai", "Mumbai", 50, 1200.0, lazyPool5);
+		wonderla5.getWonderlaDetails();
+
+		LazyPool lazyPool6 = new LazyPool(6, "Tidal Wave", "Surf Pool", 60.0, false);
+		Wonderla wonderla6 = new Wonderla(6, "Adlabs Aquamagica", "Khopoli", 35, 850.0, lazyPool6);
+		wonderla6.getWonderlaDetails();
+
+		LazyPool lazyPool7 = new LazyPool(7, "Ocean Drift", "Lazy Pool", 200.0, false);
+		Wonderla wonderla7 = new Wonderla(7, "Black Thunder Coimbatore", "Coimbatore", 42, 800.0, lazyPool7);
+		wonderla7.getWonderlaDetails();
+
+		LazyPool lazyPool8 = new LazyPool(8, "Aqua Tornado", "Vortex Pool", 40.0, false);
+		Wonderla wonderla8 = new Wonderla(8, "Kishkinta Chennai", "Chennai", 38, 750.0, lazyPool8);
+		wonderla8.getWonderlaDetails();
+
+		LazyPool lazyPool9 = new LazyPool(9, "Cool Zone", "Kids Pool", 20.0, false);
+		Wonderla wonderla9 = new Wonderla(9, "Ramoji Film City", "Hyderabad", 30, 1300.0, lazyPool9);
+		wonderla9.getWonderlaDetails();
+
+		LazyPool lazyPool10 = new LazyPool(10, "Glacier Bay", "Wave Pool", 70.0, true);
+		Wonderla wonderla10 = new Wonderla(10, "Worlds of Wonder Noida", "Noida", 48, 1000.0, lazyPool10);
+		wonderla10.getWonderlaDetails();
+
+		LazyPool lazyPool11 = new LazyPool(11, "Storm Bay", "Surf Pool", 55.0, false);
+		Wonderla wonderla11 = new Wonderla(11, "Wet N Joy Lonavala", "Lonavala", 32, 899.0, lazyPool11);
+		wonderla11.getWonderlaDetails();
+
+		LazyPool lazyPool12 = new LazyPool(12, "Adventure River", "Lazy Pool", 150.0, false);
+		Wonderla wonderla12 = new Wonderla(12, "Spread Eagle Jaipur", "Jaipur", 28, 700.0, lazyPool12);
+		wonderla12.getWonderlaDetails();
+
+		LazyPool lazyPool13 = new LazyPool(13, "Thunder Falls", "Plunge Pool", 35.0, false);
+		Wonderla wonderla13 = new Wonderla(13, "Jaldhara Water Park Ahmedabad", "Ahmedabad", 25, 650.0, lazyPool13);
+		wonderla13.getWonderlaDetails();
+
+		LazyPool lazyPool14 = new LazyPool(14, "Moonlight Pool", "Infinity Pool", 45.0, true);
+		Wonderla wonderla14 = new Wonderla(14, "Fun World Goa", "Goa", 36, 850.0, lazyPool14);
+		wonderla14.getWonderlaDetails();
+
+		LazyPool lazyPool15 = new LazyPool(15, "Rapid Rush", "Rapid Pool", 65.0, false);
+		Wonderla wonderla15 = new Wonderla(15, "Ocean Park Vizag", "Visakhapatnam", 30, 750.0, lazyPool15);
+		wonderla15.getWonderlaDetails();
+
+		LazyPool lazyPool16 = new LazyPool(16, "Jungle Waterfall", "Waterfall Pool", 30.0, false);
+		Wonderla wonderla16 = new Wonderla(16, "Drizzling Land Mysore", "Mysore", 22, 600.0, lazyPool16);
+		wonderla16.getWonderlaDetails();
+
+		LazyPool lazyPool17 = new LazyPool(17, "Neon Pool", "Glow Pool", 28.0, true);
+		Wonderla wonderla17 = new Wonderla(17, "Magic World Chandigarh", "Chandigarh", 33, 800.0, lazyPool17);
+		wonderla17.getWonderlaDetails();
+
+		LazyPool lazyPool18 = new LazyPool(18, "Tropical Bay", "Wave Pool", 90.0, false);
+		Wonderla wonderla18 = new Wonderla(18, "Aqua Planet Indore", "Indore", 27, 680.0, lazyPool18);
+		wonderla18.getWonderlaDetails();
+
+		LazyPool lazyPool19 = new LazyPool(19, "Chill Oasis", "Relax Pool", 22.0, true);
+		Wonderla wonderla19 = new Wonderla(19, "Splash Nagpur", "Nagpur", 20, 550.0, lazyPool19);
+		wonderla19.getWonderlaDetails();
+
+		LazyPool lazyPool20 = new LazyPool(20, "Aqua Bliss", "Leisure Pool", 40.0, false);
+		Wonderla wonderla20 = new Wonderla(20, "Water Kingdom Bhopal", "Bhopal", 24, 620.0, lazyPool20);
 		wonderla20.getWonderlaDetails();
+
 
 	}
 }

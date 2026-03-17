@@ -1,6 +1,6 @@
 class BigDaddyExecutor {
 	public static void main(String[] args) {
-
+/*
 		Cassino cassino1 = new Cassino();
 		cassino1.cassinoId = 1;
 		cassino1.cassinoName = "Royal Flush";
@@ -299,7 +299,89 @@ class BigDaddyExecutor {
 		bigDaddy20.capacity = 260;
 		bigDaddy20.entryFee = 3200.0;
 		bigDaddy20.cassino = cassino20;
+		bigDaddy20.getBigDaddyDetails(); */
+		
+
+		Cassino cassino1 = new Cassino(1, "Royal Flush", "Poker", 20, true);
+		BigDaddy bigDaddy1 = new BigDaddy(1, "BigDaddy Goa", "Panaji, Goa", 500, 2000.0, cassino1);
+		bigDaddy1.getBigDaddyDetails();
+
+		Cassino cassino2 = new Cassino(2, "Gold Rush", "Blackjack", 15, false);
+		BigDaddy bigDaddy2 = new BigDaddy(2, "BigDaddy Mumbai", "Mumbai, Maharashtra", 400, 1500.0, cassino2);
+		bigDaddy2.getBigDaddyDetails();
+
+		Cassino cassino3 = new Cassino(3, "Diamond Deck", "Roulette", 25, true);
+		BigDaddy bigDaddy3 = new BigDaddy(3, "BigDaddy Delhi", "New Delhi", 600, 3000.0, cassino3);
+		bigDaddy3.getBigDaddyDetails();
+
+		Cassino cassino4 = new Cassino(4, "Spade Palace", "Baccarat", 10, true);
+		BigDaddy bigDaddy4 = new BigDaddy(4, "BigDaddy Bangalore", "Bangalore, Karnataka", 350, 2500.0, cassino4);
+		bigDaddy4.getBigDaddyDetails();
+
+		Cassino cassino5 = new Cassino(5, "Lucky Star", "Slot Machines", 50, false);
+		BigDaddy bigDaddy5 = new BigDaddy(5, "BigDaddy Hyderabad", "Hyderabad, Telangana", 700, 1000.0, cassino5);
+		bigDaddy5.getBigDaddyDetails();
+
+		Cassino cassino6 = new Cassino(6, "Ace of Spades", "Teen Patti", 30, false);
+		BigDaddy bigDaddy6 = new BigDaddy(6, "BigDaddy Chennai", "Chennai, Tamil Nadu", 450, 1200.0, cassino6);
+		bigDaddy6.getBigDaddyDetails();
+
+		Cassino cassino7 = new Cassino(7, "Kings Club", "Poker", 18, true);
+		BigDaddy bigDaddy7 = new BigDaddy(7, "BigDaddy Pune", "Pune, Maharashtra", 300, 1800.0, cassino7);
+		bigDaddy7.getBigDaddyDetails();
+
+		Cassino cassino8 = new Cassino(8, "Jokers Wild", "Rummy", 22, false);
+		BigDaddy bigDaddy8 = new BigDaddy(8, "BigDaddy Kolkata", "Kolkata, West Bengal", 380, 900.0, cassino8);
+		bigDaddy8.getBigDaddyDetails();
+
+		Cassino cassino9 = new Cassino(9, "Night Royale", "Craps", 12, true);
+		BigDaddy bigDaddy9 = new BigDaddy(9, "BigDaddy Jaipur", "Jaipur, Rajasthan", 250, 2200.0, cassino9);
+		bigDaddy9.getBigDaddyDetails();
+
+		Cassino cassino10 = new Cassino(10, "Silver Chip", "Blackjack", 16, false);
+		BigDaddy bigDaddy10 = new BigDaddy(10, "BigDaddy Ahmedabad", "Ahmedabad, Gujarat", 320, 1100.0, cassino10);
+		bigDaddy10.getBigDaddyDetails();
+
+		Cassino cassino11 = new Cassino(11, "Grand Vegas", "Roulette", 35, true);
+		BigDaddy bigDaddy11 = new BigDaddy(11, "BigDaddy Surat", "Surat, Gujarat", 420, 1700.0, cassino11);
+		bigDaddy11.getBigDaddyDetails();
+
+		Cassino cassino12 = new Cassino(12, "Platinum Lounge", "Baccarat", 8, true);
+		BigDaddy bigDaddy12 = new BigDaddy(12, "BigDaddy Lucknow", "Lucknow, Uttar Pradesh", 280, 3500.0, cassino12);
+		bigDaddy12.getBigDaddyDetails();
+
+		Cassino cassino13 = new Cassino(13, "High Roller", "Poker", 28, true);
+		BigDaddy bigDaddy13 = new BigDaddy(13, "BigDaddy Chandigarh", "Chandigarh, Punjab", 360, 2800.0, cassino13);
+		bigDaddy13.getBigDaddyDetails();
+
+		Cassino cassino14 = new Cassino(14, "Neon Nights", "Slot Machines", 60, false);
+		BigDaddy bigDaddy14 = new BigDaddy(14, "BigDaddy Indore", "Indore, Madhya Pradesh", 550, 800.0, cassino14);
+		bigDaddy14.getBigDaddyDetails();
+
+		Cassino cassino15 = new Cassino(15, "Crown Jewel", "Teen Patti", 20, false);
+		BigDaddy bigDaddy15 = new BigDaddy(15, "BigDaddy Nagpur", "Nagpur, Maharashtra", 290, 1300.0, cassino15);
+		bigDaddy15.getBigDaddyDetails();
+
+		Cassino cassino16 = new Cassino(16, "Fortune Palace", "Rummy", 14, false);
+		BigDaddy bigDaddy16 = new BigDaddy(16, "BigDaddy Kochi", "Kochi, Kerala", 310, 1600.0, cassino16);
+		bigDaddy16.getBigDaddyDetails();
+
+		Cassino cassino17 = new Cassino(17, "Mystic Cards", "Blackjack", 18, true);
+		BigDaddy bigDaddy17 = new BigDaddy(17, "BigDaddy Vizag", "Visakhapatnam, AP", 340, 2100.0, cassino17);
+		bigDaddy17.getBigDaddyDetails();
+
+		Cassino cassino18 = new Cassino(18, "Wild Card", "Craps", 11, false);
+		BigDaddy bigDaddy18 = new BigDaddy(18, "BigDaddy Bhopal", "Bhopal, MP", 270, 950.0, cassino18);
+		bigDaddy18.getBigDaddyDetails();
+
+		Cassino cassino19 = new Cassino(19, "The Jackpot", "Poker", 24, true);
+		BigDaddy bigDaddy19 = new BigDaddy(19, "BigDaddy Mysore", "Mysore, Karnataka", 390, 2400.0, cassino19);
+		bigDaddy19.getBigDaddyDetails();
+
+		Cassino cassino20 = new Cassino(20, "Emerald Suite", "Baccarat", 9, true);
+		BigDaddy bigDaddy20 = new BigDaddy(20, "BigDaddy Coimbatore", "Coimbatore, Tamil Nadu", 260, 3200.0, cassino20);
 		bigDaddy20.getBigDaddyDetails();
+
 
 	}
 }

@@ -1,6 +1,6 @@
 class GovernmentExecutor {
 	public static void main(String[] args) {
-
+/*
 		Policy policy1 = new Policy();
 		policy1.policyId = 1;
 		policy1.policyName = "Digital India";
@@ -299,7 +299,88 @@ class GovernmentExecutor {
 		government20.ministries = 30;
 		government20.isDemocratic = true;
 		government20.policy = policy20;
+		government20.getGovernmentDetails(); */
+
+		Policy policy1 = new Policy(1, "Digital India", "Technology", 148000.0, true);
+		Government government1 = new Government(1, "Government of India", "India", 30, true, policy1);
+		government1.getGovernmentDetails();
+
+		Policy policy2 = new Policy(2, "Swachh Bharat", "Sanitation", 62000.0, true);
+		Government government2 = new Government(2, "Government of India", "India", 30, true, policy2);
+		government2.getGovernmentDetails();
+
+		Policy policy3 = new Policy(3, "PM Awas Yojana", "Housing", 180000.0, true);
+		Government government3 = new Government(3, "Government of India", "India", 30, true, policy3);
+		government3.getGovernmentDetails();
+
+		Policy policy4 = new Policy(4, "Krishi Bhagya", "Agriculture", 5000.0, true);
+		Government government4 = new Government(4, "Government of Karnataka", "India", 25, true, policy4);
+		government4.getGovernmentDetails();
+
+		Policy policy5 = new Policy(5, "Ayushman Bharat", "Health", 64000.0, true);
+		Government government5 = new Government(5, "Government of India", "India", 30, true, policy5);
+		government5.getGovernmentDetails();
+
+		Policy policy6 = new Policy(6, "Make in India", "Manufacturing", 95000.0, true);
+		Government government6 = new Government(6, "Government of India", "India", 30, true, policy6);
+		government6.getGovernmentDetails();
+
+		Policy policy7 = new Policy(7, "Startup India", "Entrepreneurship", 10000.0, true);
+		Government government7 = new Government(7, "Government of India", "India", 30, true, policy7);
+		government7.getGovernmentDetails();
+
+		Policy policy8 = new Policy(8, "Smart Cities Mission", "Urban Dev", 480000.0, true);
+		Government government8 = new Government(8, "Government of India", "India", 30, true, policy8);
+		government8.getGovernmentDetails();
+
+		Policy policy9 = new Policy(9, "KIIFB", "Infrastructure", 50000.0, true);
+		Government government9 = new Government(9, "Government of Kerala", "India", 20, true, policy9);
+		government9.getGovernmentDetails();
+
+		Policy policy10 = new Policy(10, "PM Jan Dhan Yojana", "Finance", 12000.0, true);
+		Government government10 = new Government(10, "Government of India", "India", 30, true, policy10);
+		government10.getGovernmentDetails();
+
+		Policy policy11 = new Policy(11, "National Education Policy", "Education", 93000.0, true);
+		Government government11 = new Government(11, "Government of India", "India", 30, true, policy11);
+		government11.getGovernmentDetails();
+
+		Policy policy12 = new Policy(12, "PLI Scheme", "Industry", 197000.0, true);
+		Government government12 = new Government(12, "Government of India", "India", 30, true, policy12);
+		government12.getGovernmentDetails();
+
+		Policy policy13 = new Policy(13, "Rythu Bandhu", "Agriculture", 12000.0, true);
+		Government government13 = new Government(13, "Government of Telangana", "India", 22, true, policy13);
+		government13.getGovernmentDetails();
+
+		Policy policy14 = new Policy(14, "Jal Jeevan Mission", "Water", 360000.0, true);
+		Government government14 = new Government(14, "Government of India", "India", 30, true, policy14);
+		government14.getGovernmentDetails();
+
+		Policy policy15 = new Policy(15, "PM Kisan", "Agriculture", 75000.0, true);
+		Government government15 = new Government(15, "Government of India", "India", 30, true, policy15);
+		government15.getGovernmentDetails();
+
+		Policy policy16 = new Policy(16, "MNREGA", "Employment", 730000.0, true);
+		Government government16 = new Government(16, "Government of India", "India", 30, true, policy16);
+		government16.getGovernmentDetails();
+
+		Policy policy17 = new Policy(17, "Mumbai Metro Project", "Transport", 250000.0, true);
+		Government government17 = new Government(17, "Government of Maharashtra", "India", 28, true, policy17);
+		government17.getGovernmentDetails();
+
+		Policy policy18 = new Policy(18, "National Pension System", "Finance", 8000.0, true);
+		Government government18 = new Government(18, "Government of India", "India", 30, true, policy18);
+		government18.getGovernmentDetails();
+
+		Policy policy19 = new Policy(19, "Atmanirbhar Bharat", "Economy", 200000.0, true);
+		Government government19 = new Government(19, "Government of India", "India", 30, true, policy19);
+		government19.getGovernmentDetails();
+
+		Policy policy20 = new Policy(20, "Green Energy Policy", "Environment", 44000.0, true);
+		Government government20 = new Government(20, "Government of India", "India", 30, true, policy20);
 		government20.getGovernmentDetails();
+
 
 	}
 }

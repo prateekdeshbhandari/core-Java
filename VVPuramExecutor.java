@@ -1,6 +1,6 @@
 class VVPuramExecutor {
 	public static void main(String[] args) {
-
+/*
 		FoodStreet foodStreet1 = new FoodStreet();
 		foodStreet1.foodId = 1;
 		foodStreet1.foodName = "Masala Dosa";
@@ -299,7 +299,88 @@ class VVPuramExecutor {
 		vVPuram20.totalStalls = 72;
 		vVPuram20.isOpenAtNight = true;
 		vVPuram20.foodStreet = foodStreet20;
+		vVPuram20.getVVPuramDetails(); */
+
+		FoodStreet foodStreet1 = new FoodStreet(1, "Masala Dosa", "South Indian", 60.0, true);
+		VVPuram vVPuram1 = new VVPuram(1, "VV Puram Food Street", "Bangalore", 80, true, foodStreet1);
+		vVPuram1.getVVPuramDetails();
+
+		FoodStreet foodStreet2 = new FoodStreet(2, "Egg Bhurji", "Street Food", 80.0, false);
+		VVPuram vVPuram2 = new VVPuram(2, "VV Puram Food Street", "Bangalore", 80, true, foodStreet2);
+		vVPuram2.getVVPuramDetails();
+
+		FoodStreet foodStreet3 = new FoodStreet(3, "Pani Puri", "Chaat", 40.0, true);
+		VVPuram vVPuram3 = new VVPuram(3, "Chaat Bazaar", "Delhi", 120, true, foodStreet3);
+		vVPuram3.getVVPuramDetails();
+
+		FoodStreet foodStreet4 = new FoodStreet(4, "Gobi Manchurian", "Indo Chinese", 100.0, true);
+		VVPuram vVPuram4 = new VVPuram(4, "Rajajinagar Food Street", "Bangalore", 60, true, foodStreet4);
+		vVPuram4.getVVPuramDetails();
+
+		FoodStreet foodStreet5 = new FoodStreet(5, "Vada Pav", "Maharashtrian", 30.0, true);
+		VVPuram vVPuram5 = new VVPuram(5, "Juhu Beach Food", "Mumbai", 100, true, foodStreet5);
+		vVPuram5.getVVPuramDetails();
+
+		FoodStreet foodStreet6 = new FoodStreet(6, "Chole Bhature", "North Indian", 80.0, true);
+		VVPuram vVPuram6 = new VVPuram(6, "Sarojini Nagar Street", "Delhi", 90, true, foodStreet6);
+		vVPuram6.getVVPuramDetails();
+
+		FoodStreet foodStreet7 = new FoodStreet(7, "Mirchi Bajji", "South Indian", 50.0, true);
+		VVPuram vVPuram7 = new VVPuram(7, "Sowcarpet Street", "Chennai", 70, true, foodStreet7);
+		vVPuram7.getVVPuramDetails();
+
+		FoodStreet foodStreet8 = new FoodStreet(8, "Biryani", "Hyderabadi", 150.0, false);
+		VVPuram vVPuram8 = new VVPuram(8, "Charminar Food Lane", "Hyderabad", 110, true, foodStreet8);
+		vVPuram8.getVVPuramDetails();
+
+		FoodStreet foodStreet9 = new FoodStreet(9, "Chicken Tikka Roll", "Mughlai", 120.0, false);
+		VVPuram vVPuram9 = new VVPuram(9, "Bandra Street Food", "Mumbai", 85, true, foodStreet9);
+		vVPuram9.getVVPuramDetails();
+
+		FoodStreet foodStreet10 = new FoodStreet(10, "Idli Vada", "South Indian", 50.0, true);
+		VVPuram vVPuram10 = new VVPuram(10, "Malleshwaram 8th Cross", "Bangalore", 65, true, foodStreet10);
+		vVPuram10.getVVPuramDetails();
+
+		FoodStreet foodStreet11 = new FoodStreet(11, "Dhokla", "Gujarati", 60.0, true);
+		VVPuram vVPuram11 = new VVPuram(11, "Manek Chowk", "Ahmedabad", 150, true, foodStreet11);
+		vVPuram11.getVVPuramDetails();
+
+		FoodStreet foodStreet12 = new FoodStreet(12, "Kathi Roll", "Bengali", 70.0, false);
+		VVPuram vVPuram12 = new VVPuram(12, "New Market Food Lane", "Kolkata", 80, true, foodStreet12);
+		vVPuram12.getVVPuramDetails();
+
+		FoodStreet foodStreet13 = new FoodStreet(13, "Poha Jalebi", "Madhya Pradesh", 50.0, true);
+		VVPuram vVPuram13 = new VVPuram(13, "Sarafa Bazaar", "Indore", 100, true, foodStreet13);
+		vVPuram13.getVVPuramDetails();
+
+		FoodStreet foodStreet14 = new FoodStreet(14, "Parathe Wali Gali", "North Indian", 100.0, true);
+		VVPuram vVPuram14 = new VVPuram(14, "Chandni Chowk", "Delhi", 200, true, foodStreet14);
+		vVPuram14.getVVPuramDetails();
+
+		FoodStreet foodStreet15 = new FoodStreet(15, "Pizza", "Italian", 200.0, true);
+		VVPuram vVPuram15 = new VVPuram(15, "Brigade Road", "Bangalore", 75, true, foodStreet15);
+		vVPuram15.getVVPuramDetails();
+
+		FoodStreet foodStreet16 = new FoodStreet(16, "Punugulu", "Andhra", 40.0, true);
+		VVPuram vVPuram16 = new VVPuram(16, "Asilmetta Junction", "Vizag", 55, true, foodStreet16);
+		vVPuram16.getVVPuramDetails();
+
+		FoodStreet foodStreet17 = new FoodStreet(17, "Crepe", "French", 120.0, true);
+		VVPuram vVPuram17 = new VVPuram(17, "Beach Road Stalls", "Pondicherry", 45, true, foodStreet17);
+		vVPuram17.getVVPuramDetails();
+
+		FoodStreet foodStreet18 = new FoodStreet(18, "Shawarma", "Arabic", 130.0, false);
+		VVPuram vVPuram18 = new VVPuram(18, "Spencers Road", "Bangalore", 68, true, foodStreet18);
+		vVPuram18.getVVPuramDetails();
+
+		FoodStreet foodStreet19 = new FoodStreet(19, "Pav Bhaji", "Maharashtrian", 90.0, true);
+		VVPuram vVPuram19 = new VVPuram(19, "Kamala Mills", "Mumbai", 95, true, foodStreet19);
+		vVPuram19.getVVPuramDetails();
+
+		FoodStreet foodStreet20 = new FoodStreet(20, "Dal Baati Churma", "Rajasthani", 110.0, true);
+		VVPuram vVPuram20 = new VVPuram(20, "Govind Bhawan Lane", "Jaipur", 72, true, foodStreet20);
 		vVPuram20.getVVPuramDetails();
+
 
 	}
 }

@@ -1,6 +1,6 @@
 class CompanyExecutor {
 	public static void main(String[] args) {
-
+/*
 		Project project1 = new Project();
 		project1.projectId = 1;
 		project1.projectName = "Banking Portal";
@@ -299,7 +299,89 @@ class CompanyExecutor {
 		company20.employees = 4000;
 		company20.revenue = 3200.0;
 		company20.project = project20;
+		company20.getCompanyDetails(); */
+		
+
+		Project project1 = new Project(1, "Banking Portal", "Java Spring Boot", 12, true);
+		Company company1 = new Company(1, "Infosys", "Bangalore", 340000, 146000.0, project1);
+		company1.getCompanyDetails();
+
+		Project project2 = new Project(2, "E-Commerce Platform", "React and Node.js", 20, false);
+		Company company2 = new Company(2, "TCS", "Mumbai", 600000, 225000.0, project2);
+		company2.getCompanyDetails();
+
+		Project project3 = new Project(3, "AI Chatbot", "Python Machine Learning", 8, true);
+		Company company3 = new Company(3, "Wipro", "Bangalore", 250000, 90000.0, project3);
+		company3.getCompanyDetails();
+
+		Project project4 = new Project(4, "Cloud Migration", "AWS and Azure", 15, false);
+		Company company4 = new Company(4, "HCL Technologies", "Noida", 220000, 87000.0, project4);
+		company4.getCompanyDetails();
+
+		Project project5 = new Project(5, "Mobile App Development", "Flutter and Dart", 6, true);
+		Company company5 = new Company(5, "Tech Mahindra", "Pune", 150000, 53000.0, project5);
+		company5.getCompanyDetails();
+
+		Project project6 = new Project(6, "Data Analytics Dashboard", "Python and Tableau", 10, true);
+		Company company6 = new Company(6, "Cognizant", "Chennai", 340000, 120000.0, project6);
+		company6.getCompanyDetails();
+
+		Project project7 = new Project(7, "ERP Implementation", "SAP", 25, false);
+		Company company7 = new Company(7, "Accenture India", "Hyderabad", 300000, 180000.0, project7);
+		company7.getCompanyDetails();
+
+		Project project8 = new Project(8, "Cybersecurity System", "Ethical Hacking Tools", 9, true);
+		Company company8 = new Company(8, "IBM India", "Bangalore", 140000, 75000.0, project8);
+		company8.getCompanyDetails();
+
+		Project project9 = new Project(9, "Blockchain Ledger", "Ethereum and Solidity", 7, false);
+		Company company9 = new Company(9, "Oracle India", "Bangalore", 45000, 42000.0, project9);
+		company9.getCompanyDetails();
+
+		Project project10 = new Project(10, "Hospital Management System", "Java and MySQL", 14, true);
+		Company company10 = new Company(10, "Mphasis", "Bangalore", 35000, 12000.0, project10);
+		company10.getCompanyDetails();
+
+		Project project11 = new Project(11, "IoT Smart Home System", "Raspberry Pi and Python", 5, true);
+		Company company11 = new Company(11, "Persistent Systems", "Pune", 23000, 8000.0, project11);
+		company11.getCompanyDetails();
+
+		Project project12 = new Project(12, "Inventory Management Tool", "Angular and Spring", 11, false);
+		Company company12 = new Company(12, "L&T Infotech", "Mumbai", 30000, 14000.0, project12);
+		company12.getCompanyDetails();
+
+		Project project13 = new Project(13, "Video Streaming Platform", "React and AWS", 18, false);
+		Company company13 = new Company(13, "Freshworks", "Chennai", 6000, 5000.0, project13);
+		company13.getCompanyDetails();
+
+		Project project14 = new Project(14, "Smart Agriculture System", "IoT and Machine Learning", 8, true);
+		Company company14 = new Company(14, "Zoho Corp", "Chennai", 15000, 7500.0, project14);
+		company14.getCompanyDetails();
+
+		Project project15 = new Project(15, "Payment Gateway", "Node.js and Stripe API", 9, true);
+		Company company15 = new Company(15, "Razorpay", "Bangalore", 3000, 2000.0, project15);
+		company15.getCompanyDetails();
+
+		Project project16 = new Project(16, "Logistics Tracking System", "GPS and Java", 13, false);
+		Company company16 = new Company(16, "Delhivery", "Gurgaon", 12000, 6000.0, project16);
+		company16.getCompanyDetails();
+
+		Project project17 = new Project(17, "CRM Software", "Salesforce", 16, true);
+		Company company17 = new Company(17, "Mindtree", "Bangalore", 38000, 14000.0, project17);
+		company17.getCompanyDetails();
+
+		Project project18 = new Project(18, "HR Management System", "PHP and Laravel", 7, true);
+		Company company18 = new Company(18, "Hexaware", "Mumbai", 27000, 9000.0, project18);
+		company18.getCompanyDetails();
+
+		Project project19 = new Project(19, "Social Media Analytics", "Python and NLP", 6, false);
+		Company company19 = new Company(19, "Mu Sigma", "Bangalore", 10000, 4500.0, project19);
+		company19.getCompanyDetails();
+
+		Project project20 = new Project(20, "EdTech LMS Platform", "Vue.js and Django", 10, false);
+		Company company20 = new Company(20, "Unacademy", "Bangalore", 4000, 3200.0, project20);
 		company20.getCompanyDetails();
+
 
 	}
 }

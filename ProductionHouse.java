@@ -5,6 +5,16 @@ class ProductionHouse {
 	int moviesProduced;
 	double totalRevenue;
 	Movie movie;
+	
+	public ProductionHouse(int houseId, String houseName, String country, int moviesProduced, double totalRevenue, Movie movie) {
+		this.houseId = houseId;
+		this.houseName = houseName;
+		this.country = country;
+		this.moviesProduced = moviesProduced;
+		this.totalRevenue = totalRevenue;
+		this.movie = movie;
+	}
+	
 	public void getProductionHouseDetails() {
 		System.out.println("ProductionHouse Details:");
 		System.out.println("HouseId: " + houseId);

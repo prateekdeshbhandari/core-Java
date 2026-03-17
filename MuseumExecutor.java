@@ -1,6 +1,6 @@
 class MuseumExecutor {
 	public static void main(String[] args) {
-
+/*
 		Diamond diamond1 = new Diamond();
 		diamond1.diamondId = 1;
 		diamond1.diamondName = "Kohinoor";
@@ -299,7 +299,89 @@ class MuseumExecutor {
 		museum20.totalExhibits = 4000;
 		museum20.entryFee = 15.0;
 		museum20.diamond = diamond20;
+		museum20.getMuseumDetails(); */
+		
+
+		Diamond diamond1 = new Diamond(1, "Kohinoor", "Colorless", 105.6, true);
+		Museum museum1 = new Museum(1, "National Museum New Delhi", "New Delhi", 2000, 20.0, diamond1);
+		museum1.getMuseumDetails();
+
+		Diamond diamond2 = new Diamond(2, "Hope Diamond", "Deep Blue", 45.52, true);
+		Museum museum2 = new Museum(2, "Smithsonian Museum", "Washington DC", 15000, 0.0, diamond2);
+		museum2.getMuseumDetails();
+
+		Diamond diamond3 = new Diamond(3, "Regent Diamond", "Colorless", 140.64, true);
+		Museum museum3 = new Museum(3, "Louvre Museum", "Paris", 35000, 17.0, diamond3);
+		museum3.getMuseumDetails();
+
+		Diamond diamond4 = new Diamond(4, "Orlov Diamond", "Greenish Blue", 189.62, true);
+		Museum museum4 = new Museum(4, "Kremlin Armory Museum", "Moscow", 4000, 12.0, diamond4);
+		museum4.getMuseumDetails();
+
+		Diamond diamond5 = new Diamond(5, "Dresden Green", "Natural Green", 40.7, true);
+		Museum museum5 = new Museum(5, "Dresden State Art Collections", "Dresden", 3000, 14.0, diamond5);
+		museum5.getMuseumDetails();
+
+		Diamond diamond6 = new Diamond(6, "Cullinan I", "Colorless", 530.2, true);
+		Museum museum6 = new Museum(6, "Tower of London", "London", 1000, 28.0, diamond6);
+		museum6.getMuseumDetails();
+
+		Diamond diamond7 = new Diamond(7, "Sancy Diamond", "Pale Yellow", 55.23, true);
+		Museum museum7 = new Museum(7, "Louvre Museum", "Paris", 35000, 17.0, diamond7);
+		museum7.getMuseumDetails();
+
+		Diamond diamond8 = new Diamond(8, "Wittelsbach Diamond", "Deep Blue", 35.56, true);
+		Museum museum8 = new Museum(8, "Ashmolean Museum", "Oxford", 8000, 0.0, diamond8);
+		museum8.getMuseumDetails();
+
+		Diamond diamond9 = new Diamond(9, "Pink Star", "Vivid Pink", 59.6, true);
+		Museum museum9 = new Museum(9, "Museum of Natural History", "New York", 33000, 23.0, diamond9);
+		museum9.getMuseumDetails();
+
+		Diamond diamond10 = new Diamond(10, "Moussaieff Red", "Fancy Red", 5.11, true);
+		Museum museum10 = new Museum(10, "Salar Jung Museum", "Hyderabad", 47000, 20.0, diamond10);
+		museum10.getMuseumDetails();
+
+		Diamond diamond11 = new Diamond(11, "Centenary Diamond", "Colorless", 273.85, true);
+		Museum museum11 = new Museum(11, "De Beers Museum", "Johannesburg", 500, 15.0, diamond11);
+		museum11.getMuseumDetails();
+
+		Diamond diamond12 = new Diamond(12, "Millennium Star", "D Flawless", 203.04, true);
+		Museum museum12 = new Museum(12, "British Museum", "London", 80000, 0.0, diamond12);
+		museum12.getMuseumDetails();
+
+		Diamond diamond13 = new Diamond(13, "Graff Pink", "Intense Pink", 24.78, true);
+		Museum museum13 = new Museum(13, "Victoria and Albert Museum", "London", 2300000, 0.0, diamond13);
+		museum13.getMuseumDetails();
+
+		Diamond diamond14 = new Diamond(14, "Spirit of de Grisogono", "Natural Black", 312.24, true);
+		Museum museum14 = new Museum(14, "Chhatrapati Shivaji Museum", "Mumbai", 5000, 85.0, diamond14);
+		museum14.getMuseumDetails();
+
+		Diamond diamond15 = new Diamond(15, "Taylor-Burton Diamond", "D Color", 69.42, true);
+		Museum museum15 = new Museum(15, "Palazzo Pitti", "Florence", 11000, 16.0, diamond15);
+		museum15.getMuseumDetails();
+
+		Diamond diamond16 = new Diamond(16, "Red Cross Diamond", "Canary Yellow", 205.07, true);
+		Museum museum16 = new Museum(16, "Indian Museum Kolkata", "Kolkata", 60000, 30.0, diamond16);
+		museum16.getMuseumDetails();
+
+		Diamond diamond17 = new Diamond(17, "Incomparable Diamond", "Brownish Yellow", 407.48, true);
+		Museum museum17 = new Museum(17, "Prado Museum", "Madrid", 7600, 15.0, diamond17);
+		museum17.getMuseumDetails();
+
+		Diamond diamond18 = new Diamond(18, "Star of Africa", "Colorless", 3106.0, true);
+		Museum museum18 = new Museum(18, "State Hermitage Museum", "Saint Petersburg", 3000000, 18.0, diamond18);
+		museum18.getMuseumDetails();
+
+		Diamond diamond19 = new Diamond(19, "Florentine Diamond", "Yellow", 137.27, false);
+		Museum museum19 = new Museum(19, "Mysore Palace Museum", "Mysore", 800, 70.0, diamond19);
+		museum19.getMuseumDetails();
+
+		Diamond diamond20 = new Diamond(20, "Nassak Diamond", "Light Blue", 89.62, true);
+		Museum museum20 = new Museum(20, "Government Museum Chennai", "Chennai", 4000, 15.0, diamond20);
 		museum20.getMuseumDetails();
+
 
 	}
 }

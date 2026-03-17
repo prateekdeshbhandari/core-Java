@@ -5,6 +5,16 @@ class Rythms {
 	int totalInstruments;
 	boolean hasRepairService;
 	MusicInstrument musicInstrument;
+	
+	public Rythms(int rythmsId, String storeName, String location, int totalInstruments, boolean hasRepairService, MusicInstrument musicInstrument) {
+		this.rythmsId = rythmsId;
+		this.storeName = storeName;
+		this.location = location;
+		this.totalInstruments = totalInstruments;
+		this.hasRepairService = hasRepairService;
+		this.musicInstrument = musicInstrument;
+	}
+	
 	public void getRythmsDetails() {
 		System.out.println("Rythms Details:");
 		System.out.println("Rythms Id: " + rythmsId);

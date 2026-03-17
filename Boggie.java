@@ -5,6 +5,14 @@ class Boggie{
 	int seatCapacity;
 	boolean isAC;
 	String boggieColor;
+	
+	public Boggie(	int boggieId,String boggieType,int seatCapacity,boolean isAC,String boggieColor){
+		this.boggieId=boggieId;
+		this.boggieType=boggieType;
+		this.seatCapacity=seatCapacity;
+		this.isAC=isAC;
+		this.boggieColor=boggieColor;
+	}
 
 	public void getBoggieDetails(){
 		System.out.println("The boggie details are : ");

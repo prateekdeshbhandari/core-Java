@@ -1,7 +1,7 @@
 class TrainExecutor{
 
 	public static void main(String[] args){
-
+		/*  //through instance variable
 		//1
 		Boggie boggie1 = new Boggie();
 		boggie1.boggieId = 101;
@@ -351,7 +351,89 @@ class TrainExecutor{
 		train20.destination = "Amritsar";
 		train20.totalSeats = 1000;
 		train20.boggie = boggie20;
-		train20.getTrainDetails();
-
+		train20.getTrainDetails(); 
+		*/
+		
+		//through parameterized constructor
+		
+		Boggie boggie1 = new Boggie(101,"sleeper",72,false,"blue");
+		Train train1 = new Train(1,"Karnataka Express","Bangalore","Delhi",1200,boggie1);
+		train1.boggie = boggie1;
+		train1.getTrainDetails(); 
+Boggie boggie2 = new Boggie(102, "AC", 60, true, "Red");
+		Train train2 = new Train(2, "Rajdhani Express", "Delhi", "Mumbai", 1000, boggie2);
+		train2.getTrainDetails();
+ 
+		Boggie boggie3 = new Boggie(103, "General", 90, false, "Green");
+		Train train3 = new Train(3, "Shatabdi Express", "Chennai", "Bangalore", 800, boggie3);
+		train3.getTrainDetails();
+ 
+		Boggie boggie4 = new Boggie(104, "Sleeper", 72, false, "Blue");
+		Train train4 = new Train(4, "Duronto Express", "Kolkata", "Delhi", 950, boggie4);
+		train4.getTrainDetails();
+ 
+		Boggie boggie5 = new Boggie(105, "AC", 60, true, "White");
+		Train train5 = new Train(5, "Garib Rath", "Patna", "Delhi", 900, boggie5);
+		train5.getTrainDetails();
+ 
+		Boggie boggie6 = new Boggie(106, "General", 100, false, "Yellow");
+		Train train6 = new Train(6, "Intercity Express", "Hyderabad", "Bangalore", 850, boggie6);
+		train6.getTrainDetails();
+ 
+		Boggie boggie7 = new Boggie(107, "Sleeper", 72, false, "Blue");
+		Train train7 = new Train(7, "Jan Shatabdi", "Pune", "Mumbai", 700, boggie7);
+		train7.getTrainDetails();
+ 
+		Boggie boggie8 = new Boggie(108, "AC", 60, true, "Silver");
+		Train train8 = new Train(8, "Tejas Express", "Mumbai", "Goa", 750, boggie8);
+		train8.getTrainDetails();
+ 
+		Boggie boggie9 = new Boggie(109, "Sleeper", 72, false, "Blue");
+		Train train9 = new Train(9, "Humsafar Express", "Ahmedabad", "Delhi", 880, boggie9);
+		train9.getTrainDetails();
+ 
+		Boggie boggie10 = new Boggie(110, "AC", 60, true, "Red");
+		Train train10 = new Train(10, "Vande Bharat", "Delhi", "Varanasi", 600, boggie10);
+		train10.getTrainDetails();
+ 
+		Boggie boggie11 = new Boggie(111, "General", 95, false, "Green");
+		Train train11 = new Train(11, "Island Express", "Kanyakumari", "Bangalore", 950, boggie11);
+		train11.getTrainDetails();
+ 
+		Boggie boggie12 = new Boggie(112, "Sleeper", 72, false, "Blue");
+		Train train12 = new Train(12, "Kerala Express", "Trivandrum", "Delhi", 1100, boggie12);
+		train12.getTrainDetails();
+ 
+		Boggie boggie13 = new Boggie(113, "AC", 60, true, "White");
+		Train train13 = new Train(13, "Mysore Express", "Chennai", "Mysore", 700, boggie13);
+		train13.getTrainDetails();
+ 
+		Boggie boggie14 = new Boggie(114, "General", 100, false, "Yellow");
+		Train train14 = new Train(14, "Madurai Express", "Chennai", "Madurai", 850, boggie14);
+		train14.getTrainDetails();
+ 
+		Boggie boggie15 = new Boggie(115, "Sleeper", 72, false, "Blue");
+		Train train15 = new Train(15, "Uday Express", "Coimbatore", "Bangalore", 780, boggie15);
+		train15.getTrainDetails();
+ 
+		Boggie boggie16 = new Boggie(116, "AC", 60, true, "Silver");
+		Train train16 = new Train(16, "Double Decker", "Chennai", "Bangalore", 650, boggie16);
+		train16.getTrainDetails();
+ 
+		Boggie boggie17 = new Boggie(117, "General", 100, false, "Green");
+		Train train17 = new Train(17, "Passenger Express", "Hubli", "Bangalore", 600, boggie17);
+		train17.getTrainDetails();
+ 
+		Boggie boggie18 = new Boggie(118, "Sleeper", 72, false, "Blue");
+		Train train18 = new Train(18, "Gujarat Express", "Ahmedabad", "Mumbai", 870, boggie18);
+		train18.getTrainDetails();
+ 
+		Boggie boggie19 = new Boggie(119, "AC", 60, true, "Red");
+		Train train19 = new Train(19, "Lucknow Express", "Delhi", "Lucknow", 920, boggie19);
+		train19.getTrainDetails();
+ 
+		Boggie boggie20 = new Boggie(120, "Sleeper", 72, false, "Blue");
+		Train train20 = new Train(20, "Amritsar Express", "Delhi", "Amritsar", 1000, boggie20);
+		train20.getTrainDetails();		
 	}
 }

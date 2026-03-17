@@ -5,6 +5,16 @@ class Universe {
 	double ageInBillionYears;
 	boolean isExpanding;
 	Earth earth;
+	
+	public Universe(int universeId, String universeName, String galaxyType, double ageInBillionYears, boolean isExpanding, Earth earth) {
+		this.universeId = universeId;
+		this.universeName = universeName;
+		this.galaxyType = galaxyType;
+		this.ageInBillionYears = ageInBillionYears;
+		this.isExpanding = isExpanding;
+		this.earth = earth;
+	}
+	
 	public void getUniverseDetails() {
 		System.out.println("Universe Details:");
 		System.out.println("UniverseId: " + universeId);

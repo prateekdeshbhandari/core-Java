@@ -1,6 +1,6 @@
 class UniverseExecutor {
 	public static void main(String[] args) {
-
+/*
 		Earth earth1 = new Earth();
 		earth1.earthId = 1;
 		earth1.continent = "Asia";
@@ -299,7 +299,88 @@ class UniverseExecutor {
 		universe20.ageInBillionYears = 13.5;
 		universe20.isExpanding = true;
 		universe20.earth = earth20;
+		universe20.getUniverseDetails(); */
+
+		Earth earth1 = new Earth(1, "Asia", "Tropical", 4700000000, 44614000.0);
+		Universe universe1 = new Universe(1, "Milky Way Universe", "Spiral", 13.8, true, earth1);
+		universe1.getUniverseDetails();
+
+		Earth earth2 = new Earth(2, "Africa", "Arid", 1400000000, 30370000.0);
+		Universe universe2 = new Universe(2, "Andromeda Galaxy Zone", "Spiral", 10.0, true, earth2);
+		universe2.getUniverseDetails();
+
+		Earth earth3 = new Earth(3, "Europe", "Temperate", 750000000, 10530000.0);
+		Universe universe3 = new Universe(3, "Observable Universe", "Mixed", 13.8, true, earth3);
+		universe3.getUniverseDetails();
+
+		Earth earth4 = new Earth(4, "North America", "Continental", 600000000, 24709000.0);
+		Universe universe4 = new Universe(4, "Local Group", "Irregular", 12.0, true, earth4);
+		universe4.getUniverseDetails();
+
+		Earth earth5 = new Earth(5, "South America", "Tropical", 430000000, 17840000.0);
+		Universe universe5 = new Universe(5, "Virgo Supercluster", "Elliptical", 11.5, true, earth5);
+		universe5.getUniverseDetails();
+
+		Earth earth6 = new Earth(6, "Australia", "Arid", 26000000, 7692000.0);
+		Universe universe6 = new Universe(6, "Laniakea Supercluster", "Mixed", 13.0, true, earth6);
+		universe6.getUniverseDetails();
+
+		Earth earth7 = new Earth(7, "Antarctica", "Polar", 1100, 14200000.0);
+		Universe universe7 = new Universe(7, "Perseus Cluster", "Irregular", 9.0, true, earth7);
+		universe7.getUniverseDetails();
+
+		Earth earth8 = new Earth(8, "Arctic Zone", "Polar", 4000000, 14056000.0);
+		Universe universe8 = new Universe(8, "Coma Cluster", "Elliptical", 8.5, true, earth8);
+		universe8.getUniverseDetails();
+
+		Earth earth9 = new Earth(9, "Pacific Region", "Oceanic", 50000000, 165250000.0);
+		Universe universe9 = new Universe(9, "Bootes Supercluster", "Mixed", 10.5, true, earth9);
+		universe9.getUniverseDetails();
+
+		Earth earth10 = new Earth(10, "Indian Ocean Region", "Humid", 2000000000, 70560000.0);
+		Universe universe10 = new Universe(10, "Shapley Supercluster", "Mixed", 11.0, true, earth10);
+		universe10.getUniverseDetails();
+
+		Earth earth11 = new Earth(11, "Middle East", "Desert", 400000000, 6969000.0);
+		Universe universe11 = new Universe(11, "Hercules Cluster", "Spiral", 9.5, true, earth11);
+		universe11.getUniverseDetails();
+
+		Earth earth12 = new Earth(12, "Central Asia", "Steppe", 100000000, 5449000.0);
+		Universe universe12 = new Universe(12, "Centaurus Supercluster", "Elliptical", 10.8, true, earth12);
+		universe12.getUniverseDetails();
+
+		Earth earth13 = new Earth(13, "Caribbean", "Tropical", 45000000, 234000.0);
+		Universe universe13 = new Universe(13, "Pisces Cetus Supercluster", "Mixed", 12.5, true, earth13);
+		universe13.getUniverseDetails();
+
+		Earth earth14 = new Earth(14, "Scandinavia", "Subarctic", 27000000, 1248000.0);
+		Universe universe14 = new Universe(14, "Horologium Supercluster", "Irregular", 11.2, true, earth14);
+		universe14.getUniverseDetails();
+
+		Earth earth15 = new Earth(15, "Balkans", "Mediterranean", 60000000, 550000.0);
+		Universe universe15 = new Universe(15, "Corona Borealis", "Spiral", 10.2, true, earth15);
+		universe15.getUniverseDetails();
+
+		Earth earth16 = new Earth(16, "Sahara Region", "Hyper Arid", 3000000, 9200000.0);
+		Universe universe16 = new Universe(16, "Aquarius Supercluster", "Elliptical", 9.8, true, earth16);
+		universe16.getUniverseDetails();
+
+		Earth earth17 = new Earth(17, "Amazon Basin", "Rainforest", 35000000, 7000000.0);
+		Universe universe17 = new Universe(17, "Sculptor Wall", "Mixed", 12.1, true, earth17);
+		universe17.getUniverseDetails();
+
+		Earth earth18 = new Earth(18, "Himalayas", "Alpine", 15000000, 600000.0);
+		Universe universe18 = new Universe(18, "Great Wall", "Mixed", 13.2, true, earth18);
+		universe18.getUniverseDetails();
+
+		Earth earth19 = new Earth(19, "Siberia", "Subarctic", 38000000, 13100000.0);
+		Universe universe19 = new Universe(19, "CfA2 Great Wall", "Irregular", 11.8, true, earth19);
+		universe19.getUniverseDetails();
+
+		Earth earth20 = new Earth(20, "Deccan Plateau", "Semi-Arid", 300000000, 500000.0);
+		Universe universe20 = new Universe(20, "Sloan Great Wall", "Mixed", 13.5, true, earth20);
 		universe20.getUniverseDetails();
+
 
 	}
 }

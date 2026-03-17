@@ -4,6 +4,15 @@ class Stock {
 	String sector;
 	double currentPrice;
 	double percentChange;
+	
+	public Stock(int stockId, String companyName, String sector, double currentPrice, double percentChange) {
+		this.stockId = stockId;
+		this.companyName = companyName;
+		this.sector = sector;
+		this.currentPrice = currentPrice;
+		this.percentChange = percentChange;
+	}
+	
 	public void getStockDetails() {
 		System.out.println("StockId: " + stockId);
 		System.out.println("CompanyName: " + companyName);

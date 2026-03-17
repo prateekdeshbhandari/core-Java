@@ -1,6 +1,6 @@
 class LinkedInExecutor {
 	public static void main(String[] args) {
-
+/*
 		Profile profile1 = new Profile();
 		profile1.profileId = 1;
 		profile1.fullName = "Narayana Murthy";
@@ -299,7 +299,88 @@ class LinkedInExecutor {
 		linkedIn20.followers = 2800000;
 		linkedIn20.isVerified = true;
 		linkedIn20.profile = profile20;
+		linkedIn20.getLinkedInDetails(); */
+
+		Profile profile1 = new Profile(1, "Narayana Murthy", "Founder", "Java Python Leadership", 30000.0);
+		LinkedIn linkedIn1 = new LinkedIn(1, "Infosys", "IT Services", 5000000, true, profile1);
+		linkedIn1.getLinkedInDetails();
+
+		Profile profile2 = new Profile(2, "Rajesh Gopinathan", "CEO", "Strategy Management", 25000.0);
+		LinkedIn linkedIn2 = new LinkedIn(2, "TCS", "IT Services", 4500000, true, profile2);
+		linkedIn2.getLinkedInDetails();
+
+		Profile profile3 = new Profile(3, "Sundar Pichai", "CEO Google", "AI Cloud Leadership", 15000000.0);
+		LinkedIn linkedIn3 = new LinkedIn(3, "Google", "Technology", 28000000, true, profile3);
+		linkedIn3.getLinkedInDetails();
+
+		Profile profile4 = new Profile(4, "Satya Nadella", "CEO Microsoft", "Cloud Azure Leadership", 12000000.0);
+		LinkedIn linkedIn4 = new LinkedIn(4, "Microsoft", "Technology", 25000000, true, profile4);
+		linkedIn4.getLinkedInDetails();
+
+		Profile profile5 = new Profile(5, "Andy Jassy", "CEO Amazon", "Cloud AWS Leadership", 8000000.0);
+		LinkedIn linkedIn5 = new LinkedIn(5, "Amazon", "E-Commerce", 22000000, true, profile5);
+		linkedIn5.getLinkedInDetails();
+
+		Profile profile6 = new Profile(6, "Rishad Premji", "Chairman", "Strategy Business Tech", 500000.0);
+		LinkedIn linkedIn6 = new LinkedIn(6, "Wipro", "IT Services", 3000000, true, profile6);
+		linkedIn6.getLinkedInDetails();
+
+		Profile profile7 = new Profile(7, "Kalyan Krishnamurthy", "CEO Flipkart", "E-Commerce Strategy", 300000.0);
+		LinkedIn linkedIn7 = new LinkedIn(7, "Flipkart", "E-Commerce", 2000000, true, profile7);
+		linkedIn7.getLinkedInDetails();
+
+		Profile profile8 = new Profile(8, "Deepinder Goyal", "Founder Zomato", "Product Strategy Startup", 2000000.0);
+		LinkedIn linkedIn8 = new LinkedIn(8, "Zomato", "Food Tech", 1500000, true, profile8);
+		linkedIn8.getLinkedInDetails();
+
+		Profile profile9 = new Profile(9, "Sashidhar Jagdishan", "CEO HDFC Bank", "Banking Finance", 400000.0);
+		LinkedIn linkedIn9 = new LinkedIn(9, "HDFC Bank", "Banking", 2500000, true, profile9);
+		linkedIn9.getLinkedInDetails();
+
+		Profile profile10 = new Profile(10, "Harshil Mathur", "CEO Razorpay", "Fintech Payments Startup", 500000.0);
+		LinkedIn linkedIn10 = new LinkedIn(10, "Razorpay", "Fintech", 800000, true, profile10);
+		linkedIn10.getLinkedInDetails();
+
+		Profile profile11 = new Profile(11, "Girish Mathrubootham", "Founder CEO", "SaaS Product Sales", 600000.0);
+		LinkedIn linkedIn11 = new LinkedIn(11, "Freshworks", "SaaS", 900000, true, profile11);
+		linkedIn11.getLinkedInDetails();
+
+		Profile profile12 = new Profile(12, "Byju Raveendran", "Founder CEO", "Education Product", 800000.0);
+		LinkedIn linkedIn12 = new LinkedIn(12, "Byjus", "EdTech", 1200000, true, profile12);
+		linkedIn12.getLinkedInDetails();
+
+		Profile profile13 = new Profile(13, "Bhavish Aggarwal", "CEO Ola", "Mobility EV Startup", 700000.0);
+		LinkedIn linkedIn13 = new LinkedIn(13, "Ola", "Transport", 1100000, true, profile13);
+		linkedIn13.getLinkedInDetails();
+
+		Profile profile14 = new Profile(14, "Vijay Shekhar Sharma", "CEO Paytm", "Finance Tech Payment", 1200000.0);
+		LinkedIn linkedIn14 = new LinkedIn(14, "Paytm", "Fintech", 1800000, true, profile14);
+		linkedIn14.getLinkedInDetails();
+
+		Profile profile15 = new Profile(15, "S Somanath", "Chairman ISRO", "Aerospace Engineering", 2500000.0);
+		LinkedIn linkedIn15 = new LinkedIn(15, "ISRO", "Space Research", 3500000, true, profile15);
+		linkedIn15.getLinkedInDetails();
+
+		Profile profile16 = new Profile(16, "N Chandrasekaran", "Chairman Tata", "Business Strategy", 3000000.0);
+		LinkedIn linkedIn16 = new LinkedIn(16, "Tata Group", "Conglomerate", 6000000, true, profile16);
+		linkedIn16.getLinkedInDetails();
+
+		Profile profile17 = new Profile(17, "Mark Zuckerberg", "CEO Meta", "Social Media AI", 9000000.0);
+		LinkedIn linkedIn17 = new LinkedIn(17, "Meta", "Social Media", 20000000, true, profile17);
+		linkedIn17.getLinkedInDetails();
+
+		Profile profile18 = new Profile(18, "Elon Musk", "CEO Tesla", "EV AI Space", 20000000.0);
+		LinkedIn linkedIn18 = new LinkedIn(18, "Tesla", "Electric Vehicles", 18000000, true, profile18);
+		linkedIn18.getLinkedInDetails();
+
+		Profile profile19 = new Profile(19, "Tim Cook", "CEO Apple", "Product Design Supply", 10000000.0);
+		LinkedIn linkedIn19 = new LinkedIn(19, "Apple", "Consumer Electronics", 24000000, true, profile19);
+		linkedIn19.getLinkedInDetails();
+
+		Profile profile20 = new Profile(20, "Anand Mahindra", "Chairman Mahindra", "Business EV Auto", 4000000.0);
+		LinkedIn linkedIn20 = new LinkedIn(20, "Mahindra Group", "Conglomerate", 2800000, true, profile20);
 		linkedIn20.getLinkedInDetails();
+
 
 	}
 }

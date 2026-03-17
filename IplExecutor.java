@@ -1,6 +1,6 @@
 class IplExecutor {
 	public static void main(String[] args) {
-
+/*
 		Player player1 = new Player();
 		player1.playerId = 1;
 		player1.playerName = "MS Dhoni";
@@ -299,7 +299,89 @@ class IplExecutor {
 		ipl20.captain = "Rishabh Pant";
 		ipl20.titlesWon = 0;
 		ipl20.player = player20;
+		ipl20.getIplDetails(); */
+		
+
+		Player player1 = new Player(1, "MS Dhoni", "Wicket-Keeper Batsman", "Indian", 12.0);
+		Ipl ipl1 = new Ipl(1, "Chennai Super Kings", "Chennai", "MS Dhoni", 5, player1);
+		ipl1.getIplDetails();
+
+		Player player2 = new Player(2, "Rohit Sharma", "Opener Batsman", "Indian", 16.0);
+		Ipl ipl2 = new Ipl(2, "Mumbai Indians", "Mumbai", "Rohit Sharma", 5, player2);
+		ipl2.getIplDetails();
+
+		Player player3 = new Player(3, "Virat Kohli", "Batsman", "Indian", 15.0);
+		Ipl ipl3 = new Ipl(3, "Royal Challengers Bangalore", "Bangalore", "Virat Kohli", 0, player3);
+		ipl3.getIplDetails();
+
+		Player player4 = new Player(4, "KL Rahul", "Wicket-Keeper Batsman", "Indian", 17.0);
+		Ipl ipl4 = new Ipl(4, "Lucknow Super Giants", "Lucknow", "KL Rahul", 0, player4);
+		ipl4.getIplDetails();
+
+		Player player5 = new Player(5, "Hardik Pandya", "All-Rounder", "Indian", 15.0);
+		Ipl ipl5 = new Ipl(5, "Gujarat Titans", "Ahmedabad", "Hardik Pandya", 1, player5);
+		ipl5.getIplDetails();
+
+		Player player6 = new Player(6, "Shreyas Iyer", "Middle Order Batsman", "Indian", 12.25);
+		Ipl ipl6 = new Ipl(6, "Kolkata Knight Riders", "Kolkata", "Shreyas Iyer", 3, player6);
+		ipl6.getIplDetails();
+
+		Player player7 = new Player(7, "David Warner", "Opener Batsman", "Australian", 6.25);
+		Ipl ipl7 = new Ipl(7, "Delhi Capitals", "Delhi", "David Warner", 0, player7);
+		ipl7.getIplDetails();
+
+		Player player8 = new Player(8, "Sanju Samson", "Wicket-Keeper Batsman", "Indian", 14.0);
+		Ipl ipl8 = new Ipl(8, "Rajasthan Royals", "Jaipur", "Sanju Samson", 1, player8);
+		ipl8.getIplDetails();
+
+		Player player9 = new Player(9, "Kane Williamson", "Batsman", "New Zealander", 5.0);
+		Ipl ipl9 = new Ipl(9, "Sunrisers Hyderabad", "Hyderabad", "Pat Cummins", 1, player9);
+		ipl9.getIplDetails();
+
+		Player player10 = new Player(10, "Faf du Plessis", "Opener Batsman", "South African", 7.0);
+		Ipl ipl10 = new Ipl(10, "Royal Challengers Bangalore", "Bangalore", "Faf du Plessis", 0, player10);
+		ipl10.getIplDetails();
+
+		Player player11 = new Player(11, "Jasprit Bumrah", "Fast Bowler", "Indian", 12.0);
+		Ipl ipl11 = new Ipl(11, "Mumbai Indians", "Mumbai", "Hardik Pandya", 5, player11);
+		ipl11.getIplDetails();
+
+		Player player12 = new Player(12, "Ravindra Jadeja", "All-Rounder", "Indian", 16.0);
+		Ipl ipl12 = new Ipl(12, "Chennai Super Kings", "Chennai", "Ruturaj Gaikwad", 5, player12);
+		ipl12.getIplDetails();
+
+		Player player13 = new Player(13, "Pat Cummins", "Fast Bowler", "Australian", 20.5);
+		Ipl ipl13 = new Ipl(13, "Sunrisers Hyderabad", "Hyderabad", "Pat Cummins", 1, player13);
+		ipl13.getIplDetails();
+
+		Player player14 = new Player(14, "Mitchell Starc", "Fast Bowler", "Australian", 24.75);
+		Ipl ipl14 = new Ipl(14, "Kolkata Knight Riders", "Kolkata", "Shreyas Iyer", 3, player14);
+		ipl14.getIplDetails();
+
+		Player player15 = new Player(15, "Yuzvendra Chahal", "Leg Spinner", "Indian", 6.5);
+		Ipl ipl15 = new Ipl(15, "Rajasthan Royals", "Jaipur", "Sanju Samson", 1, player15);
+		ipl15.getIplDetails();
+
+		Player player16 = new Player(16, "Heinrich Klaasen", "Wicket-Keeper Batsman", "South African", 23.0);
+		Ipl ipl16 = new Ipl(16, "Sunrisers Hyderabad", "Hyderabad", "Pat Cummins", 1, player16);
+		ipl16.getIplDetails();
+
+		Player player17 = new Player(17, "Shubman Gill", "Opener Batsman", "Indian", 8.0);
+		Ipl ipl17 = new Ipl(17, "Gujarat Titans", "Ahmedabad", "Shubman Gill", 1, player17);
+		ipl17.getIplDetails();
+
+		Player player18 = new Player(18, "Rishabh Pant", "Wicket-Keeper Batsman", "Indian", 16.0);
+		Ipl ipl18 = new Ipl(18, "Delhi Capitals", "Delhi", "Rishabh Pant", 0, player18);
+		ipl18.getIplDetails();
+
+		Player player19 = new Player(19, "Quinton de Kock", "Wicket-Keeper Batsman", "South African", 4.4);
+		Ipl ipl19 = new Ipl(19, "Lucknow Super Giants", "Lucknow", "KL Rahul", 0, player19);
+		ipl19.getIplDetails();
+
+		Player player20 = new Player(20, "Axar Patel", "All-Rounder", "Indian", 9.0);
+		Ipl ipl20 = new Ipl(20, "Delhi Capitals", "Delhi", "Rishabh Pant", 0, player20);
 		ipl20.getIplDetails();
+
 
 	}
 }

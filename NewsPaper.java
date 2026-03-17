@@ -5,6 +5,16 @@ class NewsPaper {
 	int circulation;
 	double pricePerCopy;
 	Article article;
+	
+	public NewsPaper(int paperId, String paperName, String language, int circulation, double pricePerCopy, Article article) {
+		this.paperId = paperId;
+		this.paperName = paperName;
+		this.language = language;
+		this.circulation = circulation;
+		this.pricePerCopy = pricePerCopy;
+		this.article = article;
+	}
+	
 	public void getNewsPaperDetails() {
 		System.out.println("NewsPaper Details:");
 		System.out.println("Paperid: " + paperid);

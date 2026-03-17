@@ -1,6 +1,6 @@
 class PcExecutor {
 	public static void main(String[] args) {
-
+/*
 		Hardware hardware1 = new Hardware();
 		hardware1.hardwareId = 1;
 		hardware1.hardwareName = "GPU";
@@ -299,7 +299,89 @@ class PcExecutor {
 		pc20.ram = 32;
 		pc20.price = 160000;
 		pc20.hardware = hardware20;
+		pc20.getPcDetails(); */
+		
+
+		Hardware hardware1 = new Hardware(1, "GPU", "NVIDIA", 35000.0, true);
+		Pc pc1 = new Pc(1, "Dell", "Intel i7", 16, 90000.0, hardware1);
+		pc1.getPcDetails();
+
+		Hardware hardware2 = new Hardware(2, "CPU Cooler", "Cooler Master", 4500.0, true);
+		Pc pc2 = new Pc(2, "HP", "AMD Ryzen 5", 8, 55000.0, hardware2);
+		pc2.getPcDetails();
+
+		Hardware hardware3 = new Hardware(3, "SSD", "Samsung", 8000.0, true);
+		Pc pc3 = new Pc(3, "Lenovo", "Intel i5", 16, 75000.0, hardware3);
+		pc3.getPcDetails();
+
+		Hardware hardware4 = new Hardware(4, "Motherboard", "ASUS", 12000.0, true);
+		Pc pc4 = new Pc(4, "Asus", "Intel i9", 32, 150000.0, hardware4);
+		pc4.getPcDetails();
+
+		Hardware hardware5 = new Hardware(5, "RAM", "Corsair", 5500.0, true);
+		Pc pc5 = new Pc(5, "Acer", "AMD Ryzen 7", 32, 95000.0, hardware5);
+		pc5.getPcDetails();
+
+		Hardware hardware6 = new Hardware(6, "Mechanical Keyboard", "Logitech", 6000.0, false);
+		Pc pc6 = new Pc(6, "Apple", "Apple M2", 16, 130000.0, hardware6);
+		pc6.getPcDetails();
+
+		Hardware hardware7 = new Hardware(7, "Gaming Mouse", "Razer", 3500.0, false);
+		Pc pc7 = new Pc(7, "MSI", "Intel i7", 16, 110000.0, hardware7);
+		pc7.getPcDetails();
+
+		Hardware hardware8 = new Hardware(8, "Power Supply Unit", "Seasonic", 7000.0, true);
+		Pc pc8 = new Pc(8, "Gigabyte", "AMD Ryzen 9", 64, 180000.0, hardware8);
+		pc8.getPcDetails();
+
+		Hardware hardware9 = new Hardware(9, "Monitor", "LG", 18000.0, false);
+		Pc pc9 = new Pc(9, "Dell", "Intel i5", 8, 65000.0, hardware9);
+		pc9.getPcDetails();
+
+		Hardware hardware10 = new Hardware(10, "Webcam", "Logitech", 4000.0, false);
+		Pc pc10 = new Pc(10, "HP", "Intel i3", 8, 40000.0, hardware10);
+		pc10.getPcDetails();
+
+		Hardware hardware11 = new Hardware(11, "Sound Card", "Creative", 5000.0, true);
+		Pc pc11 = new Pc(11, "Lenovo", "Intel i7", 16, 85000.0, hardware11);
+		pc11.getPcDetails();
+
+		Hardware hardware12 = new Hardware(12, "Network Card", "TP-Link", 2500.0, true);
+		Pc pc12 = new Pc(12, "Acer", "AMD Ryzen 5", 16, 60000.0, hardware12);
+		pc12.getPcDetails();
+
+		Hardware hardware13 = new Hardware(13, "HDD", "Seagate", 3500.0, true);
+		Pc pc13 = new Pc(13, "Apple", "Apple M3", 24, 175000.0, hardware13);
+		pc13.getPcDetails();
+
+		Hardware hardware14 = new Hardware(14, "Blu-ray Drive", "LG", 6000.0, true);
+		Pc pc14 = new Pc(14, "MSI", "Intel i9", 32, 200000.0, hardware14);
+		pc14.getPcDetails();
+
+		Hardware hardware15 = new Hardware(15, "USB Hub", "Anker", 1500.0, false);
+		Pc pc15 = new Pc(15, "HP", "AMD Ryzen 3", 4, 35000.0, hardware15);
+		pc15.getPcDetails();
+
+		Hardware hardware16 = new Hardware(16, "Graphics Tablet", "Wacom", 15000.0, false);
+		Pc pc16 = new Pc(16, "Dell", "Intel i7", 16, 95000.0, hardware16);
+		pc16.getPcDetails();
+
+		Hardware hardware17 = new Hardware(17, "Capture Card", "Elgato", 12000.0, false);
+		Pc pc17 = new Pc(17, "Asus", "AMD Ryzen 7", 32, 120000.0, hardware17);
+		pc17.getPcDetails();
+
+		Hardware hardware18 = new Hardware(18, "Liquid Cooling System", "NZXT", 9000.0, true);
+		Pc pc18 = new Pc(18, "Gigabyte", "Intel i9", 64, 220000.0, hardware18);
+		pc18.getPcDetails();
+
+		Hardware hardware19 = new Hardware(19, "External SSD", "WD", 7500.0, false);
+		Pc pc19 = new Pc(19, "Lenovo", "Intel i5", 8, 70000.0, hardware19);
+		pc19.getPcDetails();
+
+		Hardware hardware20 = new Hardware(20, "VR Headset", "Meta", 40000.0, false);
+		Pc pc20 = new Pc(20, "Acer", "AMD Ryzen 9", 32, 160000.0, hardware20);
 		pc20.getPcDetails();
+
 
 	}
 }

@@ -6,6 +6,16 @@ class Formula1{
 	int laps;
 	String season;
 	Franchise franchise;
+	
+	public Formula1(int raceId, String raceName, String location, int laps, String season, Franchise franchise) {
+		this.raceId = raceId;
+		this.raceName = raceName;
+		this.location = location;
+		this.laps = laps;
+		this.season = season;
+		this.franchise = franchise;
+	}
+ 
 
 	public void getRaceDetails(){
 		System.out.println("Formula1 Race Details:");

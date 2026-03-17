@@ -1,6 +1,6 @@
 class PeriodicTableExecutor {
 	public static void main(String[] args) {
-
+/*
 		Element element1 = new Element();
 		element1.atomicNumber = 1;
 		element1.elementName = "Hydrogen";
@@ -299,7 +299,88 @@ class PeriodicTableExecutor {
 		table20.totalElements = 118;
 		table20.period = 6;
 		table20.element = element20;
-		table20.getPeriodicTableDetails();
+		table20.getPeriodicTableDetails(); */
+		
+
+		Element element1 = new Element(1, "Hydrogen", "H", 1.008, false);
+		PeriodicTable periodicTable1 = new PeriodicTable(1, "Mendeleev Table", "Non-Metal", 118, 1, element1);
+		periodicTable1.getPeriodicTableDetails();
+
+		Element element2 = new Element(2, "Helium", "He", 4.003, false);
+		PeriodicTable periodicTable2 = new PeriodicTable(2, "IUPAC Table", "Noble Gas", 118, 1, element2);
+		periodicTable2.getPeriodicTableDetails();
+
+		Element element3 = new Element(3, "Carbon", "C", 12.011, false);
+		PeriodicTable periodicTable3 = new PeriodicTable(3, "Modern Table", "Non-Metal", 118, 2, element3);
+		periodicTable3.getPeriodicTableDetails();
+
+		Element element4 = new Element(4, "Oxygen", "O", 15.999, false);
+		PeriodicTable periodicTable4 = new PeriodicTable(4, "Mendeleev Table", "Non-Metal", 118, 2, element4);
+		periodicTable4.getPeriodicTableDetails();
+
+		Element element5 = new Element(5, "Sodium", "Na", 22.99, true);
+		PeriodicTable periodicTable5 = new PeriodicTable(5, "IUPAC Table", "Alkali Metal", 118, 3, element5);
+		periodicTable5.getPeriodicTableDetails();
+
+		Element element6 = new Element(6, "Aluminium", "Al", 26.982, true);
+		PeriodicTable periodicTable6 = new PeriodicTable(6, "Modern Table", "Post-Transition Metal", 118, 3, element6);
+		periodicTable6.getPeriodicTableDetails();
+
+		Element element7 = new Element(7, "Iron", "Fe", 55.845, true);
+		PeriodicTable periodicTable7 = new PeriodicTable(7, "Mendeleev Table", "Transition Metal", 118, 4, element7);
+		periodicTable7.getPeriodicTableDetails();
+
+		Element element8 = new Element(8, "Copper", "Cu", 63.546, true);
+		PeriodicTable periodicTable8 = new PeriodicTable(8, "IUPAC Table", "Transition Metal", 118, 4, element8);
+		periodicTable8.getPeriodicTableDetails();
+
+		Element element9 = new Element(9, "Silver", "Ag", 107.868, true);
+		PeriodicTable periodicTable9 = new PeriodicTable(9, "Modern Table", "Transition Metal", 118, 5, element9);
+		periodicTable9.getPeriodicTableDetails();
+
+		Element element10 = new Element(10, "Gold", "Au", 196.967, true);
+		PeriodicTable periodicTable10 = new PeriodicTable(10, "Mendeleev Table", "Transition Metal", 118, 6, element10);
+		periodicTable10.getPeriodicTableDetails();
+
+		Element element11 = new Element(11, "Uranium", "U", 238.029, true);
+		PeriodicTable periodicTable11 = new PeriodicTable(11, "IUPAC Table", "Actinide", 118, 7, element11);
+		periodicTable11.getPeriodicTableDetails();
+
+		Element element12 = new Element(12, "Chlorine", "Cl", 35.45, false);
+		PeriodicTable periodicTable12 = new PeriodicTable(12, "Modern Table", "Halogen", 118, 3, element12);
+		periodicTable12.getPeriodicTableDetails();
+
+		Element element13 = new Element(13, "Calcium", "Ca", 40.078, true);
+		PeriodicTable periodicTable13 = new PeriodicTable(13, "Mendeleev Table", "Alkaline Earth Metal", 118, 4, element13);
+		periodicTable13.getPeriodicTableDetails();
+
+		Element element14 = new Element(14, "Lead", "Pb", 207.2, true);
+		PeriodicTable periodicTable14 = new PeriodicTable(14, "IUPAC Table", "Post-Transition Metal", 118, 6, element14);
+		periodicTable14.getPeriodicTableDetails();
+
+		Element element15 = new Element(15, "Silicon", "Si", 28.085, false);
+		PeriodicTable periodicTable15 = new PeriodicTable(15, "Modern Table", "Metalloid", 118, 3, element15);
+		periodicTable15.getPeriodicTableDetails();
+
+		Element element16 = new Element(16, "Platinum", "Pt", 195.084, true);
+		PeriodicTable periodicTable16 = new PeriodicTable(16, "Mendeleev Table", "Transition Metal", 118, 6, element16);
+		periodicTable16.getPeriodicTableDetails();
+
+		Element element17 = new Element(17, "Neon", "Ne", 20.18, false);
+		PeriodicTable periodicTable17 = new PeriodicTable(17, "IUPAC Table", "Noble Gas", 118, 2, element17);
+		periodicTable17.getPeriodicTableDetails();
+
+		Element element18 = new Element(18, "Sulfur", "S", 32.06, false);
+		PeriodicTable periodicTable18 = new PeriodicTable(18, "Modern Table", "Non-Metal", 118, 3, element18);
+		periodicTable18.getPeriodicTableDetails();
+
+		Element element19 = new Element(19, "Zinc", "Zn", 65.38, true);
+		PeriodicTable periodicTable19 = new PeriodicTable(19, "Mendeleev Table", "Transition Metal", 118, 4, element19);
+		periodicTable19.getPeriodicTableDetails();
+
+		Element element20 = new Element(20, "Mercury", "Hg", 200.592, true);
+		PeriodicTable periodicTable20 = new PeriodicTable(20, "IUPAC Table", "Transition Metal", 118, 6, element20);
+		periodicTable20.getPeriodicTableDetails();
 
 	}
 }

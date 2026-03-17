@@ -5,6 +5,16 @@ class Salon {
 	int staffCount;
 	boolean isUnisex;
 	Service service;
+	
+	public Salon(int salonId, String salonName, String location, int staffCount, boolean isUnisex, Service service) {
+		this.salonId = salonId;
+		this.salonName = salonName;
+		this.location = location;
+		this.staffCount = staffCount;
+		this.isUnisex = isUnisex;
+		this.service = service;
+	}
+	
 	public void getSalonDetails() {
 		System.out.println("Salon Details:");
 		System.out.println("SalonId: " + salonId);

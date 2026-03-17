@@ -1,6 +1,6 @@
 class FactoryExecutor {
 	public static void main(String[] args) {
-
+/*
 		Machine machine1 = new Machine();
 		machine1.machineId = 1;
 		machine1.machineName = "CNC Lathe";
@@ -299,7 +299,89 @@ class FactoryExecutor {
 		factory20.workers = 150;
 		factory20.productionCapacity = 75000.0;
 		factory20.machine = machine20;
+		factory20.getFactoryDetails(); */
+
+
+		Machine machine1 = new Machine(1, "CNC Lathe", "Metal Cutting", 15.5, true);
+		Factory factory1 = new Factory(1, "Tata Steel Plant", "Jamshedpur", 500, 10000.0, machine1);
+		factory1.getFactoryDetails();
+
+		Machine machine2 = new Machine(2, "Hydraulic Press", "Metal Forming", 22.0, false);
+		Factory factory2 = new Factory(2, "Mahindra Auto Plant", "Pune", 800, 5000.0, machine2);
+		factory2.getFactoryDetails();
+
+		Machine machine3 = new Machine(3, "Injection Moulding", "Plastic Forming", 18.0, true);
+		Factory factory3 = new Factory(3, "Reliance Polymer Plant", "Hazira", 350, 8000.0, machine3);
+		factory3.getFactoryDetails();
+
+		Machine machine4 = new Machine(4, "Robotic Welder", "Welding", 30.0, true);
+		Factory factory4 = new Factory(4, "Maruti Suzuki Plant", "Manesar", 1200, 15000.0, machine4);
+		factory4.getFactoryDetails();
+
+		Machine machine5 = new Machine(5, "Conveyor Belt", "Material Handling", 8.5, true);
+		Factory factory5 = new Factory(5, "Nestle Food Factory", "Moga", 400, 20000.0, machine5);
+		factory5.getFactoryDetails();
+
+		Machine machine6 = new Machine(6, "Textile Loom", "Weaving", 5.0, false);
+		Factory factory6 = new Factory(6, "Raymond Textile Mill", "Thane", 650, 12000.0, machine6);
+		factory6.getFactoryDetails();
+
+		Machine machine7 = new Machine(7, "PCB Soldering Robot", "Electronics Assembly", 12.0, true);
+		Factory factory7 = new Factory(7, "Samsung Electronics Plant", "Noida", 900, 30000.0, machine7);
+		factory7.getFactoryDetails();
+
+		Machine machine8 = new Machine(8, "Bottling Line", "Packaging", 10.0, true);
+		Factory factory8 = new Factory(8, "Coca Cola Bottling Plant", "Bangalore", 300, 50000.0, machine8);
+		factory8.getFactoryDetails();
+
+		Machine machine9 = new Machine(9, "Ball Mill", "Grinding", 40.0, false);
+		Factory factory9 = new Factory(9, "UltraTech Cement Plant", "Rajasthan", 700, 25000.0, machine9);
+		factory9.getFactoryDetails();
+
+		Machine machine10 = new Machine(10, "3D Printer", "Additive Manufacturing", 3.5, true);
+		Factory factory10 = new Factory(10, "SpaceX Parts Factory", "Hawthorne CA", 200, 500.0, machine10);
+		factory10.getFactoryDetails();
+
+		Machine machine11 = new Machine(11, "Laser Cutter", "Precision Cutting", 20.0, true);
+		Factory factory11 = new Factory(11, "BHEL Turbine Plant", "Haridwar", 1500, 300.0, machine11);
+		factory11.getFactoryDetails();
+
+		Machine machine12 = new Machine(12, "Extrusion Machine", "Plastic Extrusion", 25.0, false);
+		Factory factory12 = new Factory(12, "Pidilite Chemical Plant", "Vapi", 420, 18000.0, machine12);
+		factory12.getFactoryDetails();
+
+		Machine machine13 = new Machine(13, "Die Casting Machine", "Metal Casting", 35.0, true);
+		Factory factory13 = new Factory(13, "Hero MotoCorp Plant", "Dharuhera", 1100, 40000.0, machine13);
+		factory13.getFactoryDetails();
+
+		Machine machine14 = new Machine(14, "Freeze Dryer", "Food Processing", 14.0, true);
+		Factory factory14 = new Factory(14, "Amul Dairy Plant", "Anand", 600, 60000.0, machine14);
+		factory14.getFactoryDetails();
+
+		Machine machine15 = new Machine(15, "Turbine Generator", "Power Generation", 500.0, true);
+		Factory factory15 = new Factory(15, "NTPC Power Plant", "Korba", 2000, 100000.0, machine15);
+		factory15.getFactoryDetails();
+
+		Machine machine16 = new Machine(16, "Rotary Kiln", "Calcination", 80.0, false);
+		Factory factory16 = new Factory(16, "ACC Cement Plant", "Wadi", 550, 22000.0, machine16);
+		factory16.getFactoryDetails();
+
+		Machine machine17 = new Machine(17, "Blow Moulding", "Plastic Bottle Making", 16.0, true);
+		Factory factory17 = new Factory(17, "Bisleri Water Plant", "Mumbai", 280, 80000.0, machine17);
+		factory17.getFactoryDetails();
+
+		Machine machine18 = new Machine(18, "SMT Machine", "PCB Assembly", 9.0, true);
+		Factory factory18 = new Factory(18, "Foxconn India Plant", "Chennai", 1800, 200000.0, machine18);
+		factory18.getFactoryDetails();
+
+		Machine machine19 = new Machine(19, "Autoclave", "Sterilization", 7.5, true);
+		Factory factory19 = new Factory(19, "Cipla Pharma Plant", "Goa", 450, 5000.0, machine19);
+		factory19.getFactoryDetails();
+
+		Machine machine20 = new Machine(20, "Wind Turbine", "Renewable Energy", 0.0, true);
+		Factory factory20 = new Factory(20, "Suzlon Wind Farm", "Rajkot", 150, 75000.0, machine20);
 		factory20.getFactoryDetails();
+
 
 	}
 }

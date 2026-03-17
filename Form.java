@@ -5,6 +5,14 @@ class Form{
 	String origin;
 	int performers;
 	String costume;
+	
+	public Form(int formId, String formName, String origin, int performers, String costume) {
+		this.formId = formId;
+		this.formName = formName;
+		this.origin = origin;
+		this.performers = performers;
+		this.costume = costume;
+	}
 
 	public void getFormDetails(){
 		System.out.println("Form Id: "+formId);

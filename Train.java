@@ -6,6 +6,16 @@ class Train{
 	String destination;
 	int totalSeats;
 	Boggie boggie;
+	
+	public Train(int trainId,String trainName,String source, String destination,int totalSeats,Boggie boggie){
+		this.trainId = trainId;
+		this.trainName = trainName;
+		this.source = source;
+		this.destination = destination;
+		this.totalSeats = totalSeats;
+		this.boggie = boggie;
+		
+	}
 
 	public void getTrainDetails(){
 		System.out.println("The train details are : ");

@@ -1,6 +1,6 @@
 class ProgrammingLanguageExecutor {
 	public static void main(String[] args) {
-
+/*
 		Syntax syntax1 = new Syntax();
 		syntax1.syntaxId = 1;
 		syntax1.keyword = "class";
@@ -299,6 +299,87 @@ class ProgrammingLanguageExecutor {
 		programmingLanguage20.releaseYear = 2011;
 		programmingLanguage20.isOpenSource = true;
 		programmingLanguage20.syntax = syntax20;
+		programmingLanguage20.getProgrammingLanguageDetails(); */
+
+
+		Syntax syntax1 = new Syntax(1, "class", "Class Declaration", "class MyClass{}", true);
+		ProgrammingLanguage programmingLanguage1 = new ProgrammingLanguage(1, "Java", "Object Oriented", 1995, false, syntax1);
+		programmingLanguage1.getProgrammingLanguageDetails();
+
+		Syntax syntax2 = new Syntax(2, "def", "Function Definition", "def greet():", true);
+		ProgrammingLanguage programmingLanguage2 = new ProgrammingLanguage(2, "Python", "Multi Paradigm", 1991, true, syntax2);
+		programmingLanguage2.getProgrammingLanguageDetails();
+
+		Syntax syntax3 = new Syntax(3, "#include", "Header File", "#include<iostream>", true);
+		ProgrammingLanguage programmingLanguage3 = new ProgrammingLanguage(3, "C++", "Object Oriented", 1983, false, syntax3);
+		programmingLanguage3.getProgrammingLanguageDetails();
+
+		Syntax syntax4 = new Syntax(4, "function", "Function Declaration", "function add(){}", true);
+		ProgrammingLanguage programmingLanguage4 = new ProgrammingLanguage(4, "JavaScript", "Event Driven", 1995, true, syntax4);
+		programmingLanguage4.getProgrammingLanguageDetails();
+
+		Syntax syntax5 = new Syntax(5, "fun", "Function Declaration", "fun main(){}", true);
+		ProgrammingLanguage programmingLanguage5 = new ProgrammingLanguage(5, "Kotlin", "Object Oriented", 2011, true, syntax5);
+		programmingLanguage5.getProgrammingLanguageDetails();
+
+		Syntax syntax6 = new Syntax(6, "var", "Variable Declaration", "var name = John", true);
+		ProgrammingLanguage programmingLanguage6 = new ProgrammingLanguage(6, "Swift", "Object Oriented", 2014, true, syntax6);
+		programmingLanguage6.getProgrammingLanguageDetails();
+
+		Syntax syntax7 = new Syntax(7, "func", "Function Declaration", "func main(){}", true);
+		ProgrammingLanguage programmingLanguage7 = new ProgrammingLanguage(7, "Go", "Concurrent", 2009, true, syntax7);
+		programmingLanguage7.getProgrammingLanguageDetails();
+
+		Syntax syntax8 = new Syntax(8, "fn", "Function Declaration", "fn main(){}", true);
+		ProgrammingLanguage programmingLanguage8 = new ProgrammingLanguage(8, "Rust", "Systems Programming", 2010, true, syntax8);
+		programmingLanguage8.getProgrammingLanguageDetails();
+
+		Syntax syntax9 = new Syntax(9, "def", "Method Definition", "def hello end", true);
+		ProgrammingLanguage programmingLanguage9 = new ProgrammingLanguage(9, "Ruby", "Object Oriented", 1995, true, syntax9);
+		programmingLanguage9.getProgrammingLanguageDetails();
+
+		Syntax syntax10 = new Syntax(10, "echo", "Print Statement", "echo Hello World", false);
+		ProgrammingLanguage programmingLanguage10 = new ProgrammingLanguage(10, "PHP", "Scripting", 1994, true, syntax10);
+		programmingLanguage10.getProgrammingLanguageDetails();
+
+		Syntax syntax11 = new Syntax(11, "namespace", "Namespace Declaration", "namespace MyApp{}", true);
+		ProgrammingLanguage programmingLanguage11 = new ProgrammingLanguage(11, "C#", "Object Oriented", 2000, false, syntax11);
+		programmingLanguage11.getProgrammingLanguageDetails();
+
+		Syntax syntax12 = new Syntax(12, "interface", "Interface Declaration", "interface User{}", true);
+		ProgrammingLanguage programmingLanguage12 = new ProgrammingLanguage(12, "TypeScript", "Typed JavaScript", 2012, true, syntax12);
+		programmingLanguage12.getProgrammingLanguageDetails();
+
+		Syntax syntax13 = new Syntax(13, "void", "Return Type", "void main(){}", true);
+		ProgrammingLanguage programmingLanguage13 = new ProgrammingLanguage(13, "Dart", "Object Oriented", 2011, true, syntax13);
+		programmingLanguage13.getProgrammingLanguageDetails();
+
+		Syntax syntax14 = new Syntax(14, "object", "Singleton Object", "object Main{}", true);
+		ProgrammingLanguage programmingLanguage14 = new ProgrammingLanguage(14, "Scala", "Functional OOP", 2004, true, syntax14);
+		programmingLanguage14.getProgrammingLanguageDetails();
+
+		Syntax syntax15 = new Syntax(15, "print", "Print Function", "print(Hello)", true);
+		ProgrammingLanguage programmingLanguage15 = new ProgrammingLanguage(15, "R", "Statistical", 1993, true, syntax15);
+		programmingLanguage15.getProgrammingLanguageDetails();
+
+		Syntax syntax16 = new Syntax(16, "for", "Loop Declaration", "for i=1:10", false);
+		ProgrammingLanguage programmingLanguage16 = new ProgrammingLanguage(16, "MATLAB", "Numerical", 1984, false, syntax16);
+		programmingLanguage16.getProgrammingLanguageDetails();
+
+		Syntax syntax17 = new Syntax(17, "my", "Variable Declaration", "my $name", true);
+		ProgrammingLanguage programmingLanguage17 = new ProgrammingLanguage(17, "Perl", "Scripting", 1987, true, syntax17);
+		programmingLanguage17.getProgrammingLanguageDetails();
+
+		Syntax syntax18 = new Syntax(18, "let", "Binding", "let x = 5", true);
+		ProgrammingLanguage programmingLanguage18 = new ProgrammingLanguage(18, "Haskell", "Functional", 1990, true, syntax18);
+		programmingLanguage18.getProgrammingLanguageDetails();
+
+		Syntax syntax19 = new Syntax(19, "local", "Local Variable", "local x = 10", true);
+		ProgrammingLanguage programmingLanguage19 = new ProgrammingLanguage(19, "Lua", "Scripting", 1993, true, syntax19);
+		programmingLanguage19.getProgrammingLanguageDetails();
+
+		Syntax syntax20 = new Syntax(20, "defmodule", "Module Definition", "defmodule App do end", true);
+		ProgrammingLanguage programmingLanguage20 = new ProgrammingLanguage(20, "Elixir", "Functional", 2011, true, syntax20);
 		programmingLanguage20.getProgrammingLanguageDetails();
 
 	}

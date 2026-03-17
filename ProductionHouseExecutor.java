@@ -1,6 +1,6 @@
 class ProductionHouseExecutor {
 	public static void main(String[] args) {
-
+/*
 		Movie movie1 = new Movie();
 		movie1.movieId = 1;
 		movie1.movieName = "Brahmastra";
@@ -299,6 +299,87 @@ class ProductionHouseExecutor {
 		productionHouse20.moviesProduced = 18;
 		productionHouse20.totalRevenue = 900.0;
 		productionHouse20.movie = movie20;
+		productionHouse20.getProductionHouseDetails(); */
+		
+
+		Movie movie1 = new Movie(1, "Brahmastra", "Fantasy", 425.0, true);
+		ProductionHouse productionHouse1 = new ProductionHouse(1, "Dharma Productions", "India", 120, 5000.0, movie1);
+		productionHouse1.getProductionHouseDetails();
+
+		Movie movie2 = new Movie(2, "Tiger Zinda Hai", "Action", 565.0, true);
+		ProductionHouse productionHouse2 = new ProductionHouse(2, "Yash Raj Films", "India", 200, 8000.0, movie2);
+		productionHouse2.getProductionHouseDetails();
+
+		Movie movie3 = new Movie(3, "Avengers Endgame", "Superhero", 22600.0, true);
+		ProductionHouse productionHouse3 = new ProductionHouse(3, "Marvel Studios", "USA", 30, 150000.0, movie3);
+		productionHouse3.getProductionHouseDetails();
+
+		Movie movie4 = new Movie(4, "The Dark Knight", "Action", 10000.0, true);
+		ProductionHouse productionHouse4 = new ProductionHouse(4, "Warner Bros", "USA", 500, 200000.0, movie4);
+		productionHouse4.getProductionHouseDetails();
+
+		Movie movie5 = new Movie(5, "The Lion King", "Animation", 16600.0, true);
+		ProductionHouse productionHouse5 = new ProductionHouse(5, "Disney", "USA", 400, 300000.0, movie5);
+		productionHouse5.getProductionHouseDetails();
+
+		Movie movie6 = new Movie(6, "Chennai Express", "Comedy", 423.0, true);
+		ProductionHouse productionHouse6 = new ProductionHouse(6, "Red Chillies Entertainment", "India", 30, 3000.0, movie6);
+		productionHouse6.getProductionHouseDetails();
+
+		Movie movie7 = new Movie(7, "Dil Dhadakne Do", "Drama", 128.0, false);
+		ProductionHouse productionHouse7 = new ProductionHouse(7, "Excel Entertainment", "India", 25, 1500.0, movie7);
+		productionHouse7.getProductionHouseDetails();
+
+		Movie movie8 = new Movie(8, "Spider-Man No Way Home", "Superhero", 19000.0, true);
+		ProductionHouse productionHouse8 = new ProductionHouse(8, "Sony Pictures", "USA", 600, 180000.0, movie8);
+		productionHouse8.getProductionHouseDetails();
+
+		Movie movie9 = new Movie(9, "Jurassic World", "Sci-Fi", 16700.0, true);
+		ProductionHouse productionHouse9 = new ProductionHouse(9, "Universal Pictures", "USA", 450, 160000.0, movie9);
+		productionHouse9.getProductionHouseDetails();
+
+		Movie movie10 = new Movie(10, "KGF Chapter 2", "Action", 1200.0, true);
+		ProductionHouse productionHouse10 = new ProductionHouse(10, "Hombale Films", "India", 10, 4000.0, movie10);
+		productionHouse10.getProductionHouseDetails();
+
+		Movie movie11 = new Movie(11, "Kabir Singh", "Romance", 379.0, true);
+		ProductionHouse productionHouse11 = new ProductionHouse(11, "T-Series Films", "India", 80, 2000.0, movie11);
+		productionHouse11.getProductionHouseDetails();
+
+		Movie movie12 = new Movie(12, "Dangal", "Sports", 2024.0, true);
+		ProductionHouse productionHouse12 = new ProductionHouse(12, "Aamir Khan Productions", "India", 15, 6000.0, movie12);
+		productionHouse12.getProductionHouseDetails();
+
+		Movie movie13 = new Movie(13, "Stree 2", "Horror Comedy", 620.0, true);
+		ProductionHouse productionHouse13 = new ProductionHouse(13, "Maddock Films", "India", 20, 1800.0, movie13);
+		productionHouse13.getProductionHouseDetails();
+
+		Movie movie14 = new Movie(14, "Baahubali 2", "Epic", 1810.0, true);
+		ProductionHouse productionHouse14 = new ProductionHouse(14, "Pen Studios", "India", 40, 1200.0, movie14);
+		productionHouse14.getProductionHouseDetails();
+
+		Movie movie15 = new Movie(15, "Animal", "Action Drama", 917.0, true);
+		ProductionHouse productionHouse15 = new ProductionHouse(15, "Viacom18 Studios", "India", 35, 2500.0, movie15);
+		productionHouse15.getProductionHouseDetails();
+
+		Movie movie16 = new Movie(16, "Ek Villain", "Thriller", 105.0, false);
+		ProductionHouse productionHouse16 = new ProductionHouse(16, "Balaji Telefilms", "India", 60, 800.0, movie16);
+		productionHouse16.getProductionHouseDetails();
+
+		Movie movie17 = new Movie(17, "MS Dhoni Biopic", "Biography", 216.0, true);
+		ProductionHouse productionHouse17 = new ProductionHouse(17, "Fox Star Studios", "India", 50, 3000.0, movie17);
+		productionHouse17.getProductionHouseDetails();
+
+		Movie movie18 = new Movie(18, "Pushpa 2", "Action", 1800.0, true);
+		ProductionHouse productionHouse18 = new ProductionHouse(18, "Mythri Movie Makers", "India", 20, 2200.0, movie18);
+		productionHouse18.getProductionHouseDetails();
+
+		Movie movie19 = new Movie(19, "RRR", "Period Action", 1200.0, true);
+		ProductionHouse productionHouse19 = new ProductionHouse(19, "Sri Venkateswara Creations", "India", 25, 1600.0, movie19);
+		productionHouse19.getProductionHouseDetails();
+
+		Movie movie20 = new Movie(20, "Bard of Blood", "Thriller", 45.0, false);
+		ProductionHouse productionHouse20 = new ProductionHouse(20, "Junglee Pictures", "India", 18, 900.0, movie20);
 		productionHouse20.getProductionHouseDetails();
 
 	}

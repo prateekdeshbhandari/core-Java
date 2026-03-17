@@ -4,6 +4,15 @@ class Package {
 	String destination;
 	double price;
 	int durationDays;
+	
+	public Package(int packageId, String packageName, String destination, double price, int durationDays) {
+		this.packageId = packageId;
+		this.packageName = packageName;
+		this.destination = destination;
+		this.price = price;
+		this.durationDays = durationDays;
+	}
+	
 	public void getPackageDetails() {
 		System.out.println("PackageId: " + packageId);
 		System.out.println("PackageName: " + packageName);

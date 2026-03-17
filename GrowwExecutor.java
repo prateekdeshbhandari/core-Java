@@ -1,6 +1,6 @@
 class GrowwExecutor {
 	public static void main(String[] args) {
-
+/*
 		Stock stock1 = new Stock();
 		stock1.stockId = 1;
 		stock1.companyName = "TCS";
@@ -299,7 +299,89 @@ class GrowwExecutor {
 		groww20.totalInvestment = 400000.0;
 		groww20.isProfitable = false;
 		groww20.stock = stock20;
+		groww20.getGrowwDetails(); */
+		
+
+		Stock stock1 = new Stock(1, "TCS", "IT", 3850.0, 1.25);
+		Groww groww1 = new Groww(1, "Tech Portfolio", "Retail", 50000.0, true, stock1);
+		groww1.getGrowwDetails();
+
+		Stock stock2 = new Stock(2, "HUL", "FMCG", 2650.0, 0.85);
+		Groww groww2 = new Groww(2, "FMCG Portfolio", "Retail", 30000.0, true, stock2);
+		groww2.getGrowwDetails();
+
+		Stock stock3 = new Stock(3, "HDFC Bank", "Banking", 1680.0, 1.1);
+		Groww groww3 = new Groww(3, "Banking Portfolio", "Institutional", 500000.0, true, stock3);
+		groww3.getGrowwDetails();
+
+		Stock stock4 = new Stock(4, "Reliance", "Energy", 2950.0, -0.45);
+		Groww groww4 = new Groww(4, "Energy Portfolio", "HNI", 200000.0, false, stock4);
+		groww4.getGrowwDetails();
+
+		Stock stock5 = new Stock(5, "Sun Pharma", "Pharma", 1540.0, 2.3);
+		Groww groww5 = new Groww(5, "Pharma Portfolio", "Retail", 75000.0, true, stock5);
+		groww5.getGrowwDetails();
+
+		Stock stock6 = new Stock(6, "Tata Motors", "Auto", 980.0, -1.2);
+		Groww groww6 = new Groww(6, "Auto Portfolio", "Retail", 40000.0, false, stock6);
+		groww6.getGrowwDetails();
+
+		Stock stock7 = new Stock(7, "L and T", "Infrastructure", 3420.0, 0.65);
+		Groww groww7 = new Groww(7, "Infra Portfolio", "HNI", 150000.0, true, stock7);
+		groww7.getGrowwDetails();
+
+		Stock stock8 = new Stock(8, "Wipro", "IT", 520.0, 1.8);
+		Groww groww8 = new Groww(8, "Diversified Portfolio", "Retail", 25000.0, true, stock8);
+		groww8.getGrowwDetails();
+
+		Stock stock9 = new Stock(9, "Asian Paints", "Consumer", 3200.0, 0.95);
+		Groww groww9 = new Groww(9, "Consumer Portfolio", "Institutional", 800000.0, true, stock9);
+		groww9.getGrowwDetails();
+
+		Stock stock10 = new Stock(10, "Tata Steel", "Metal", 165.0, -2.1);
+		Groww groww10 = new Groww(10, "Metal Portfolio", "HNI", 100000.0, false, stock10);
+		groww10.getGrowwDetails();
+
+		Stock stock11 = new Stock(11, "Infosys", "IT", 1820.0, 1.4);
+		Groww groww11 = new Groww(11, "Digital Portfolio", "Retail", 60000.0, true, stock11);
+		groww11.getGrowwDetails();
+
+		Stock stock12 = new Stock(12, "ICICI Bank", "Banking", 1220.0, 0.75);
+		Groww groww12 = new Groww(12, "Blue Chip Portfolio", "Institutional", 1000000.0, true, stock12);
+		groww12.getGrowwDetails();
+
+		Stock stock13 = new Stock(13, "Bajaj Finance", "Finance", 7800.0, 1.65);
+		Groww groww13 = new Groww(13, "Mid Cap Portfolio", "Retail", 45000.0, true, stock13);
+		groww13.getGrowwDetails();
+
+		Stock stock14 = new Stock(14, "Zomato", "Food Tech", 240.0, -0.9);
+		Groww groww14 = new Groww(14, "Small Cap Portfolio", "Retail", 20000.0, false, stock14);
+		groww14.getGrowwDetails();
+
+		Stock stock15 = new Stock(15, "Adani Green", "Renewable", 1850.0, 3.2);
+		Groww groww15 = new Groww(15, "ESG Portfolio", "Institutional", 300000.0, true, stock15);
+		groww15.getGrowwDetails();
+
+		Stock stock16 = new Stock(16, "Bharti Airtel", "Telecom", 1680.0, 1.15);
+		Groww groww16 = new Groww(16, "Telecom Portfolio", "HNI", 120000.0, true, stock16);
+		groww16.getGrowwDetails();
+
+		Stock stock17 = new Stock(17, "UltraTech Cement", "Cement", 10500.0, 0.55);
+		Groww groww17 = new Groww(17, "Cement Portfolio", "Retail", 35000.0, true, stock17);
+		groww17.getGrowwDetails();
+
+		Stock stock18 = new Stock(18, "Apollo Hospitals", "Healthcare", 6400.0, 2.1);
+		Groww groww18 = new Groww(18, "Healthcare Portfolio", "Retail", 55000.0, true, stock18);
+		groww18.getGrowwDetails();
+
+		Stock stock19 = new Stock(19, "DMart", "Retail", 4600.0, 0.8);
+		Groww groww19 = new Groww(19, "Retail Portfolio", "HNI", 180000.0, true, stock19);
+		groww19.getGrowwDetails();
+
+		Stock stock20 = new Stock(20, "Hindalco", "Commodity", 580.0, -1.5);
+		Groww groww20 = new Groww(20, "Commodity Portfolio", "Institutional", 400000.0, false, stock20);
 		groww20.getGrowwDetails();
+
 
 	}
 }

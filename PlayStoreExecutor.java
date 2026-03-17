@@ -1,6 +1,6 @@
 class PlayStoreExecutor {
 	public static void main(String[] args) {
-
+/*
 		Application app1 = new Application();
 		app1.appId = 1;
 		app1.appName = "WhatsApp";
@@ -299,7 +299,88 @@ class PlayStoreExecutor {
 		playStore20.totalApps = 3500000;
 		playStore20.revenue = 5000.0;
 		playStore20.application = app20;
+		playStore20.getPlayStoreDetails(); */
+
+		Application application1 = new Application(1, "WhatsApp", "Communication", 4.2, true);
+		PlayStore playStore1 = new PlayStore(1, "Google Play India", "India", 3500000, 5000.0, application1);
+		playStore1.getPlayStoreDetails();
+
+		Application application2 = new Application(2, "Instagram", "Social Media", 4.5, true);
+		PlayStore playStore2 = new PlayStore(2, "Google Play USA", "USA", 3800000, 15000.0, application2);
+		playStore2.getPlayStoreDetails();
+
+		Application application3 = new Application(3, "BGMI", "Gaming", 4.3, true);
+		PlayStore playStore3 = new PlayStore(3, "Google Play India", "India", 3500000, 5000.0, application3);
+		playStore3.getPlayStoreDetails();
+
+		Application application4 = new Application(4, "Spotify", "Music", 4.4, false);
+		PlayStore playStore4 = new PlayStore(4, "Google Play Europe", "Europe", 3200000, 12000.0, application4);
+		playStore4.getPlayStoreDetails();
+
+		Application application5 = new Application(5, "Swiggy", "Food Delivery", 4.1, true);
+		PlayStore playStore5 = new PlayStore(5, "Google Play India", "India", 3500000, 5000.0, application5);
+		playStore5.getPlayStoreDetails();
+
+		Application application6 = new Application(6, "Netflix", "Entertainment", 4.5, false);
+		PlayStore playStore6 = new PlayStore(6, "Google Play Australia", "Australia", 2800000, 8000.0, application6);
+		playStore6.getPlayStoreDetails();
+
+		Application application7 = new Application(7, "Google Pay", "Finance", 4.3, true);
+		PlayStore playStore7 = new PlayStore(7, "Google Play India", "India", 3500000, 5000.0, application7);
+		playStore7.getPlayStoreDetails();
+
+		Application application8 = new Application(8, "Zoom", "Productivity", 4.0, false);
+		PlayStore playStore8 = new PlayStore(8, "Google Play USA", "USA", 3800000, 15000.0, application8);
+		playStore8.getPlayStoreDetails();
+
+		Application application9 = new Application(9, "Duolingo", "Education", 4.7, true);
+		PlayStore playStore9 = new PlayStore(9, "Google Play Brazil", "Brazil", 2500000, 3000.0, application9);
+		playStore9.getPlayStoreDetails();
+
+		Application application10 = new Application(10, "Ola", "Transport", 3.9, true);
+		PlayStore playStore10 = new PlayStore(10, "Google Play India", "India", 3500000, 5000.0, application10);
+		playStore10.getPlayStoreDetails();
+
+		Application application11 = new Application(11, "Candy Crush", "Gaming", 4.5, true);
+		PlayStore playStore11 = new PlayStore(11, "Google Play UK", "UK", 3100000, 9000.0, application11);
+		playStore11.getPlayStoreDetails();
+
+		Application application12 = new Application(12, "MX Player", "Media Player", 4.3, true);
+		PlayStore playStore12 = new PlayStore(12, "Google Play Southeast Asia", "Southeast Asia", 2900000, 4000.0, application12);
+		playStore12.getPlayStoreDetails();
+
+		Application application13 = new Application(13, "PhonePe", "Finance", 4.4, true);
+		PlayStore playStore13 = new PlayStore(13, "Google Play India", "India", 3500000, 5000.0, application13);
+		playStore13.getPlayStoreDetails();
+
+		Application application14 = new Application(14, "Headspace", "Health and Wellness", 4.6, false);
+		PlayStore playStore14 = new PlayStore(14, "Google Play Canada", "Canada", 2700000, 6000.0, application14);
+		playStore14.getPlayStoreDetails();
+
+		Application application15 = new Application(15, "Hotstar", "Entertainment", 4.2, false);
+		PlayStore playStore15 = new PlayStore(15, "Google Play India", "India", 3500000, 5000.0, application15);
+		playStore15.getPlayStoreDetails();
+
+		Application application16 = new Application(16, "Snapchat", "Social Media", 4.1, true);
+		PlayStore playStore16 = new PlayStore(16, "Google Play USA", "USA", 3800000, 15000.0, application16);
+		playStore16.getPlayStoreDetails();
+
+		Application application17 = new Application(17, "Naukri", "Jobs", 4.0, true);
+		PlayStore playStore17 = new PlayStore(17, "Google Play India", "India", 3500000, 5000.0, application17);
+		playStore17.getPlayStoreDetails();
+
+		Application application18 = new Application(18, "Adobe Lightroom", "Photography", 4.5, false);
+		PlayStore playStore18 = new PlayStore(18, "Google Play Japan", "Japan", 2600000, 7000.0, application18);
+		playStore18.getPlayStoreDetails();
+
+		Application application19 = new Application(19, "Byjus", "Education", 3.8, false);
+		PlayStore playStore19 = new PlayStore(19, "Google Play India", "India", 3500000, 5000.0, application19);
+		playStore19.getPlayStoreDetails();
+
+		Application application20 = new Application(20, "1mg", "Healthcare", 4.4, true);
+		PlayStore playStore20 = new PlayStore(20, "Google Play India", "India", 3500000, 5000.0, application20);
 		playStore20.getPlayStoreDetails();
+
 
 	}
 }

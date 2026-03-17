@@ -5,6 +5,16 @@ class Company {
 	int employees;
 	double revenue;
 	Project project;
+	
+	public Company(int companyId, String companyName, String location, int employees, double revenue, Project project) {
+		this.companyId = companyId;
+		this.companyName = companyName;
+		this.location = location;
+		this.employees = employees;
+		this.revenue = revenue;
+		this.project = project;
+	}
+	
 	public void getCompanyDetails() {
 		System.out.println("Company Details:");
 		System.out.println("Company Id: " + companyId);

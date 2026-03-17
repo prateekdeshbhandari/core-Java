@@ -5,6 +5,16 @@ class CafeCoffeeDay {
 	int seatingCapacity;
 	boolean hasWifi;
 	Coffee coffee;
+	
+	public CafeCoffeeDay(int cafeId, String branchName, String location, int seatingCapacity, boolean hasWifi, Coffee coffee) {
+		this.cafeId = cafeId;
+		this.branchName = branchName;
+		this.location = location;
+		this.seatingCapacity = seatingCapacity;
+		this.hasWifi = hasWifi;
+		this.coffee = coffee;
+	}
+	
 	public void getCafeCoffeeDayDetails() {
 		System.out.println("CafeCoffeeDay Details:");
 		System.out.println("CafeId: " + cafeId);

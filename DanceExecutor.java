@@ -1,6 +1,6 @@
 class DanceExecutor {
 	public static void main(String[] args) {
-
+/*
 		Form form1 = new Form();
 		form1.formId = 1;
 		form1.formName = "Bharatanatyam";
@@ -299,7 +299,89 @@ class DanceExecutor {
 		dance20.country = "India";
 		dance20.duration = 50;
 		dance20.form = form20;
+		dance20.getDanceDetails(); */
+		
+
+		Form form1 = new Form(1, "Bharatanatyam", "Tamil Nadu", 1, "Traditional Silk Saree");
+		Dance dance1 = new Dance(1, "Classical Dance", "Temple Festival", "India", 45, form1);
+		dance1.getDanceDetails();
+
+		Form form2 = new Form(2, "Kathak", "Uttar Pradesh", 2, "Ghagra Choli");
+		Dance dance2 = new Dance(2, "Storytelling Dance", "Cultural Gala", "India", 60, form2);
+		dance2.getDanceDetails();
+
+		Form form3 = new Form(3, "Odissi", "Odisha", 1, "Patta Saree");
+		Dance dance3 = new Dance(3, "Temple Dance", "National Arts Festival", "India", 50, form3);
+		dance3.getDanceDetails();
+
+		Form form4 = new Form(4, "Kuchipudi", "Andhra Pradesh", 4, "Kuchipudi Dress");
+		Dance dance4 = new Dance(4, "Devotional Dance", "State Cultural Meet", "India", 40, form4);
+		dance4.getDanceDetails();
+
+		Form form5 = new Form(5, "Manipuri", "Manipur", 6, "Potloi Skirt");
+		Dance dance5 = new Dance(5, "Ras Leela", "Manipuri Sangai Festival", "India", 55, form5);
+		dance5.getDanceDetails();
+
+		Form form6 = new Form(6, "Kathakali", "Kerala", 5, "Elaborate Makeup and Crown");
+		Dance dance6 = new Dance(6, "Epic Narrative Dance", "Kerala Festival", "India", 120, form6);
+		dance6.getDanceDetails();
+
+		Form form7 = new Form(7, "Mohiniyattam", "Kerala", 1, "White and Gold Saree");
+		Dance dance7 = new Dance(7, "Dance of the Enchantress", "Thrissur Pooram", "India", 35, form7);
+		dance7.getDanceDetails();
+
+		Form form8 = new Form(8, "Ballet", "France", 12, "Tutu and Pointe Shoes");
+		Dance dance8 = new Dance(8, "Swan Lake", "Opera House Performance", "France", 90, form8);
+		dance8.getDanceDetails();
+
+		Form form9 = new Form(9, "Salsa", "Cuba", 2, "Bright Colored Dress");
+		Dance dance9 = new Dance(9, "Latin Partner Dance", "Salsa World Championship", "Cuba", 30, form9);
+		dance9.getDanceDetails();
+
+		Form form10 = new Form(10, "Flamenco", "Spain", 3, "Flamenco Dress with Ruffles");
+		Dance dance10 = new Dance(10, "Passionate Footwork Dance", "Flamenco Biennale", "Spain", 40, form10);
+		dance10.getDanceDetails();
+
+		Form form11 = new Form(11, "Tango", "Argentina", 2, "Elegant Evening Wear");
+		Dance dance11 = new Dance(11, "Argentine Tango", "Buenos Aires Tango Festival", "Argentina", 25, form11);
+		dance11.getDanceDetails();
+
+		Form form12 = new Form(12, "Hip Hop", "United States", 8, "Street Wear");
+		Dance dance12 = new Dance(12, "Street Dance Battle", "World Hip Hop Championship", "USA", 20, form12);
+		dance12.getDanceDetails();
+
+		Form form13 = new Form(13, "Breakdance", "United States", 4, "Tracksuit and Sneakers");
+		Dance dance13 = new Dance(13, "B-Boy Showcase", "Red Bull BC One", "USA", 15, form13);
+		dance13.getDanceDetails();
+
+		Form form14 = new Form(14, "Waltz", "Austria", 2, "Ball Gown and Tuxedo");
+		Dance dance14 = new Dance(14, "Viennese Waltz", "Vienna Opera Ball", "Austria", 30, form14);
+		dance14.getDanceDetails();
+
+		Form form15 = new Form(15, "Samba", "Brazil", 20, "Feathered Carnival Costume");
+		Dance dance15 = new Dance(15, "Carnival Parade Dance", "Rio Carnival", "Brazil", 60, form15);
+		dance15.getDanceDetails();
+
+		Form form16 = new Form(16, "Bhangra", "Punjab", 10, "Kurta Pajama with Turban");
+		Dance dance16 = new Dance(16, "Harvest Celebration Dance", "Baisakhi Festival", "India", 30, form16);
+		dance16.getDanceDetails();
+
+		Form form17 = new Form(17, "Garba", "Gujarat", 50, "Chaniya Choli");
+		Dance dance17 = new Dance(17, "Navratri Circle Dance", "Navratri Festival", "India", 180, form17);
+		dance17.getDanceDetails();
+
+		Form form18 = new Form(18, "Lavani", "Maharashtra", 5, "Nine Yard Nauvari Saree");
+		Dance dance18 = new Dance(18, "Folk Entertainment Dance", "Maharashtra Lok Utsav", "India", 45, form18);
+		dance18.getDanceDetails();
+
+		Form form19 = new Form(19, "Bihu", "Assam", 15, "Mekhela Chador");
+		Dance dance19 = new Dance(19, "Spring Festival Dance", "Rongali Bihu", "India", 40, form19);
+		dance19.getDanceDetails();
+
+		Form form20 = new Form(20, "Chhau", "Jharkhand", 8, "Warrior Mask and Costume");
+		Dance dance20 = new Dance(20, "Martial Folk Dance", "Chaitra Parva", "India", 50, form20);
 		dance20.getDanceDetails();
+
 
 	}
 }

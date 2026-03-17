@@ -1,6 +1,6 @@
 class NewsPaperExecutor {
 	public static void main(String[] args) {
-
+/*
 		Article article1 = new Article();
 		article1.articleId = 1;
 		article1.headline = "India GDP Grows 7.2 Percent";
@@ -299,7 +299,88 @@ class NewsPaperExecutor {
 		newsPaper20.circulation = 750000;
 		newsPaper20.pricePerCopy = 8.0;
 		newsPaper20.article = article20;
+		newsPaper20.getNewsPaperDetails(); */
+
+		Article article1 = new Article(1, "India GDP Grows 7.2 Percent", "Economy", "Suresh Kumar", true);
+		NewsPaper newsPaper1 = new NewsPaper(1, "The Hindu", "English", 1200000, 8.0, article1);
+		newsPaper1.getNewsPaperDetails();
+
+		Article article2 = new Article(2, "New IPL Season Begins", "Sports", "Ramesh Gupta", false);
+		NewsPaper newsPaper2 = new NewsPaper(2, "Times of India", "English", 2800000, 10.0, article2);
+		newsPaper2.getNewsPaperDetails();
+
+		Article article3 = new Article(3, "Bangalore Metro Phase 3 Launch", "City", "Priya Sharma", true);
+		NewsPaper newsPaper3 = new NewsPaper(3, "Deccan Herald", "English", 600000, 7.0, article3);
+		newsPaper3.getNewsPaperDetails();
+
+		Article article4 = new Article(4, "Budget 2025 Key Highlights", "Politics", "Amit Verma", true);
+		NewsPaper newsPaper4 = new NewsPaper(4, "Hindustan Times", "English", 1500000, 9.0, article4);
+		newsPaper4.getNewsPaperDetails();
+
+		Article article5 = new Article(5, "Cauvery Water Dispute Resolved", "Regional", "Shiva Prakash", true);
+		NewsPaper newsPaper5 = new NewsPaper(5, "Vijaya Karnataka", "Kannada", 800000, 5.0, article5);
+		newsPaper5.getNewsPaperDetails();
+
+		Article article6 = new Article(6, "Hyderabad Floods Warning", "Weather", "Venkat Rao", true);
+		NewsPaper newsPaper6 = new NewsPaper(6, "Eenadu", "Telugu", 900000, 5.5, article6);
+		newsPaper6.getNewsPaperDetails();
+
+		Article article7 = new Article(7, "PM Modi Inaugurates New Railway", "National", "Kavita Singh", false);
+		NewsPaper newsPaper7 = new NewsPaper(7, "Dainik Bhaskar", "Hindi", 3500000, 6.0, article7);
+		newsPaper7.getNewsPaperDetails();
+
+		Article article8 = new Article(8, "Chennai Auto Expo 2025", "Business", "Murugan R", false);
+		NewsPaper newsPaper8 = new NewsPaper(8, "Dinamalar", "Tamil", 700000, 5.0, article8);
+		newsPaper8.getNewsPaperDetails();
+
+		Article article9 = new Article(9, "Sensex Hits 80000 Mark", "Finance", "Deepak Shah", true);
+		NewsPaper newsPaper9 = new NewsPaper(9, "Economic Times", "English", 1100000, 12.0, article9);
+		newsPaper9.getNewsPaperDetails();
+
+		Article article10 = new Article(10, "Supreme Court Verdict", "Legal", "Neha Joshi", true);
+		NewsPaper newsPaper10 = new NewsPaper(10, "Indian Express", "English", 1000000, 9.0, article10);
+		newsPaper10.getNewsPaperDetails();
+
+		Article article11 = new Article(11, "Kerala Flood Relief", "Disaster", "Rajan Nair", true);
+		NewsPaper newsPaper11 = new NewsPaper(11, "Malayala Manorama", "Malayalam", 1400000, 6.0, article11);
+		newsPaper11.getNewsPaperDetails();
+
+		Article article12 = new Article(12, "Durga Puja Preparations Begin", "Culture", "Subhash Das", false);
+		NewsPaper newsPaper12 = new NewsPaper(12, "Ananda Bazar", "Bengali", 1200000, 5.5, article12);
+		newsPaper12.getNewsPaperDetails();
+
+		Article article13 = new Article(13, "Punjab Agricultural Reforms", "Agriculture", "Harjit Singh", false);
+		NewsPaper newsPaper13 = new NewsPaper(13, "Tribune", "English", 500000, 7.0, article13);
+		newsPaper13.getNewsPaperDetails();
+
+		Article article14 = new Article(14, "UP Election Campaign", "Politics", "Rahul Mishra", true);
+		NewsPaper newsPaper14 = new NewsPaper(14, "Navbharat Times", "Hindi", 800000, 6.0, article14);
+		newsPaper14.getNewsPaperDetails();
+
+		Article article15 = new Article(15, "RBI Cuts Repo Rate", "Finance", "Anil Kapoor", true);
+		NewsPaper newsPaper15 = new NewsPaper(15, "Mint", "English", 650000, 15.0, article15);
+		newsPaper15.getNewsPaperDetails();
+
+		Article article16 = new Article(16, "Mumbai Smart City Project", "Urban", "Priti Mehta", false);
+		NewsPaper newsPaper16 = new NewsPaper(16, "DNA", "English", 400000, 8.0, article16);
+		newsPaper16.getNewsPaperDetails();
+
+		Article article17 = new Article(17, "Pune IT Corridor Expansion", "Business", "Sandeep Kulkarni", false);
+		NewsPaper newsPaper17 = new NewsPaper(17, "Pune Mirror", "English", 300000, 6.0, article17);
+		newsPaper17.getNewsPaperDetails();
+
+		Article article18 = new Article(18, "Hassan Tourism Boost", "Tourism", "Basavraj M", false);
+		NewsPaper newsPaper18 = new NewsPaper(18, "Prajavani", "Kannada", 550000, 5.0, article18);
+		newsPaper18.getNewsPaperDetails();
+
+		Article article19 = new Article(19, "Telangana New Industrial Policy", "Economy", "Suryanarayana", true);
+		NewsPaper newsPaper19 = new NewsPaper(19, "Hans India", "English", 250000, 7.0, article19);
+		newsPaper19.getNewsPaperDetails();
+
+		Article article20 = new Article(20, "Indian Space Mission 2026", "Science", "Geetha Rao", true);
+		NewsPaper newsPaper20 = new NewsPaper(20, "New Indian Express", "English", 750000, 8.0, article20);
 		newsPaper20.getNewsPaperDetails();
+
 
 	}
 }

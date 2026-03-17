@@ -1,6 +1,6 @@
 class Formula1Executor {
 	public static void main(String[] args) {
-
+/*
 		Franchise franchise1 = new Franchise();
 		franchise1.franchiseId = 1;
 		franchise1.franchiseName = "Ferrari";
@@ -299,7 +299,88 @@ class Formula1Executor {
 		race20.laps = 50;
 		race20.season = "2024";
 		race20.franchise = franchise20;
+		race20.getRaceDetails(); */
+
+		Franchise franchise1 = new Franchise(1, "Ferrari", "Italy", 80, "Red");
+		Formula1 race1 = new Formula1(1, "Italian Grand Prix", "Monza", 53, "2024", franchise1);
+		race1.getRaceDetails();
+
+		Franchise franchise2 = new Franchise(2, "Mercedes", "Germany", 75, "Silver");
+		Formula1 race2 = new Formula1(2, "German Grand Prix", "Hockenheim", 67, "2024", franchise2);
+		race2.getRaceDetails();
+
+		Franchise franchise3 = new Franchise(3, "Red Bull Racing", "Austria", 90, "Blue and Red");
+		Formula1 race3 = new Formula1(3, "Austrian Grand Prix", "Spielberg", 71, "2024", franchise3);
+		race3.getRaceDetails();
+
+		Franchise franchise4 = new Franchise(4, "McLaren", "United Kingdom", 70, "Papaya Orange");
+		Formula1 race4 = new Formula1(4, "British Grand Prix", "Silverstone", 52, "2024", franchise4);
+		race4.getRaceDetails();
+
+		Franchise franchise5 = new Franchise(5, "Alpine", "France", 65, "Blue and Pink");
+		Formula1 race5 = new Formula1(5, "French Grand Prix", "Paul Ricard", 53, "2024", franchise5);
+		race5.getRaceDetails();
+
+		Franchise franchise6 = new Franchise(6, "Aston Martin", "United Kingdom", 72, "British Racing Green");
+		Formula1 race6 = new Formula1(6, "Monaco Grand Prix", "Monte Carlo", 78, "2024", franchise6);
+		race6.getRaceDetails();
+
+		Franchise franchise7 = new Franchise(7, "Williams", "United Kingdom", 60, "White and Blue");
+		Formula1 race7 = new Formula1(7, "Spanish Grand Prix", "Barcelona", 66, "2024", franchise7);
+		race7.getRaceDetails();
+
+		Franchise franchise8 = new Franchise(8, "AlphaTauri", "Italy", 58, "Navy and White");
+		Formula1 race8 = new Formula1(8, "Japanese Grand Prix", "Suzuka", 53, "2024", franchise8);
+		race8.getRaceDetails();
+
+		Franchise franchise9 = new Franchise(9, "Alfa Romeo", "Switzerland", 55, "Red and White");
+		Formula1 race9 = new Formula1(9, "Belgian Grand Prix", "Spa-Francorchamps", 44, "2024", franchise9);
+		race9.getRaceDetails();
+
+		Franchise franchise10 = new Franchise(10, "Haas", "United States", 50, "Black and Red");
+		Formula1 race10 = new Formula1(10, "United States Grand Prix", "Austin", 56, "2024", franchise10);
+		race10.getRaceDetails();
+
+		Franchise franchise11 = new Franchise(11, "Ferrari", "Italy", 80, "Red");
+		Formula1 race11 = new Formula1(11, "Singapore Grand Prix", "Marina Bay", 62, "2024", franchise11);
+		race11.getRaceDetails();
+
+		Franchise franchise12 = new Franchise(12, "Red Bull Racing", "Austria", 90, "Blue and Red");
+		Formula1 race12 = new Formula1(12, "Abu Dhabi Grand Prix", "Yas Marina", 58, "2024", franchise12);
+		race12.getRaceDetails();
+
+		Franchise franchise13 = new Franchise(13, "Mercedes", "Germany", 75, "Silver");
+		Formula1 race13 = new Formula1(13, "Brazilian Grand Prix", "Sao Paulo", 71, "2024", franchise13);
+		race13.getRaceDetails();
+
+		Franchise franchise14 = new Franchise(14, "McLaren", "United Kingdom", 70, "Papaya Orange");
+		Formula1 race14 = new Formula1(14, "Canadian Grand Prix", "Montreal", 70, "2024", franchise14);
+		race14.getRaceDetails();
+
+		Franchise franchise15 = new Franchise(15, "Aston Martin", "United Kingdom", 72, "British Racing Green");
+		Formula1 race15 = new Formula1(15, "Mexican Grand Prix", "Mexico City", 71, "2024", franchise15);
+		race15.getRaceDetails();
+
+		Franchise franchise16 = new Franchise(16, "Alpine", "France", 65, "Blue and Pink");
+		Formula1 race16 = new Formula1(16, "Azerbaijan Grand Prix", "Baku", 51, "2024", franchise16);
+		race16.getRaceDetails();
+
+		Franchise franchise17 = new Franchise(17, "Williams", "United Kingdom", 60, "White and Blue");
+		Formula1 race17 = new Formula1(17, "Hungarian Grand Prix", "Budapest", 70, "2024", franchise17);
+		race17.getRaceDetails();
+
+		Franchise franchise18 = new Franchise(18, "Haas", "United States", 50, "Black and Red");
+		Formula1 race18 = new Formula1(18, "Dutch Grand Prix", "Zandvoort", 72, "2024", franchise18);
+		race18.getRaceDetails();
+
+		Franchise franchise19 = new Franchise(19, "AlphaTauri", "Italy", 58, "Navy and White");
+		Formula1 race19 = new Formula1(19, "Qatar Grand Prix", "Lusail", 57, "2024", franchise19);
+		race19.getRaceDetails();
+
+		Franchise franchise20 = new Franchise(20, "Alfa Romeo", "Switzerland", 55, "Red and White");
+		Formula1 race20 = new Formula1(20, "Las Vegas Grand Prix", "Las Vegas", 50, "2024", franchise20);
 		race20.getRaceDetails();
+
 
 	}
 }

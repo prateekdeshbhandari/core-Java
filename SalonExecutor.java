@@ -1,6 +1,6 @@
 class SalonExecutor {
 	public static void main(String[] args) {
-
+/*
 		Service service1 = new Service();
 		service1.serviceId = 1;
 		service1.serviceName = "Haircut";
@@ -299,7 +299,88 @@ class SalonExecutor {
 		salon20.staffCount = 12;
 		salon20.isUnisex = true;
 		salon20.service = service20;
+		salon20.getSalonDetails(); */
+
+		Service service1 = new Service(1, "Haircut", "Hair", 400.0, 30);
+		Salon salon1 = new Salon(1, "Naturals Salon", "Bangalore", 8, true, service1);
+		salon1.getSalonDetails();
+
+		Service service2 = new Service(2, "Hair Color", "Hair", 1500.0, 90);
+		Salon salon2 = new Salon(2, "Lakme Salon", "Mumbai", 10, true, service2);
+		salon2.getSalonDetails();
+
+		Service service3 = new Service(3, "Beard Trim", "Grooming", 250.0, 20);
+		Salon salon3 = new Salon(3, "Jawed Habib", "Delhi", 12, true, service3);
+		salon3.getSalonDetails();
+
+		Service service4 = new Service(4, "Hair Spa", "Hair", 1200.0, 60);
+		Salon salon4 = new Salon(4, "Toni and Guy", "Bangalore", 15, true, service4);
+		salon4.getSalonDetails();
+
+		Service service5 = new Service(5, "Facial", "Skin", 800.0, 45);
+		Salon salon5 = new Salon(5, "YLG Salon", "Bangalore", 9, true, service5);
+		salon5.getSalonDetails();
+
+		Service service6 = new Service(6, "Manicure", "Nails", 500.0, 40);
+		Salon salon6 = new Salon(6, "Green Trends", "Chennai", 11, true, service6);
+		salon6.getSalonDetails();
+
+		Service service7 = new Service(7, "Pedicure", "Nails", 600.0, 45);
+		Salon salon7 = new Salon(7, "Enrich Salon", "Mumbai", 14, true, service7);
+		salon7.getSalonDetails();
+
+		Service service8 = new Service(8, "Keratin Treatment", "Hair", 4000.0, 180);
+		Salon salon8 = new Salon(8, "B Blunt", "Mumbai", 13, true, service8);
+		salon8.getSalonDetails();
+
+		Service service9 = new Service(9, "Body Massage", "Body", 1500.0, 60);
+		Salon salon9 = new Salon(9, "Looks Salon", "Delhi", 10, true, service9);
+		salon9.getSalonDetails();
+
+		Service service10 = new Service(10, "Eyebrow Threading", "Beauty", 100.0, 15);
+		Salon salon10 = new Salon(10, "Curl Up Salon", "Hyderabad", 7, false, service10);
+		salon10.getSalonDetails();
+
+		Service service11 = new Service(11, "Waxing", "Body", 600.0, 40);
+		Salon salon11 = new Salon(11, "Hairworks", "Pune", 9, false, service11);
+		salon11.getSalonDetails();
+
+		Service service12 = new Service(12, "Balayage", "Hair", 5000.0, 180);
+		Salon salon12 = new Salon(12, "Studio 11", "Bangalore", 16, true, service12);
+		salon12.getSalonDetails();
+
+		Service service13 = new Service(13, "Scalp Treatment", "Hair", 2000.0, 60);
+		Salon salon13 = new Salon(13, "Paul Mitchel", "Delhi", 20, true, service13);
+		salon13.getSalonDetails();
+
+		Service service14 = new Service(14, "Skin Whitening", "Skin", 2500.0, 90);
+		Salon salon14 = new Salon(14, "Affinity Salon", "Gurgaon", 11, true, service14);
+		salon14.getSalonDetails();
+
+		Service service15 = new Service(15, "Bridal Makeup", "Makeup", 10000.0, 240);
+		Salon salon15 = new Salon(15, "VS Salon", "Chennai", 8, false, service15);
+		salon15.getSalonDetails();
+
+		Service service16 = new Service(16, "Hot Oil Massage", "Hair", 700.0, 45);
+		Salon salon16 = new Salon(16, "Scissors", "Kochi", 7, true, service16);
+		salon16.getSalonDetails();
+
+		Service service17 = new Service(17, "Anti Dandruff Treatment", "Hair", 900.0, 50);
+		Salon salon17 = new Salon(17, "Bounce Salon", "Ahmedabad", 9, true, service17);
+		salon17.getSalonDetails();
+
+		Service service18 = new Service(18, "Nose Piercing", "Piercing", 300.0, 10);
+		Salon salon18 = new Salon(18, "Tress Lounge", "Kolkata", 10, true, service18);
+		salon18.getSalonDetails();
+
+		Service service19 = new Service(19, "D-Tan Cleanup", "Skin", 700.0, 40);
+		Salon salon19 = new Salon(19, "Pink Root Salon", "Jaipur", 8, false, service19);
+		salon19.getSalonDetails();
+
+		Service service20 = new Service(20, "Hair Rebonding", "Hair", 3500.0, 150);
+		Salon salon20 = new Salon(20, "Aayush Salon", "Chandigarh", 12, true, service20);
 		salon20.getSalonDetails();
+
 
 	}
 }

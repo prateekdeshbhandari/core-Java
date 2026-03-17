@@ -1,6 +1,6 @@
 class RythmsExecutor {
 	public static void main(String[] args) {
-
+/*
 		MusicInstrument instrument1 = new MusicInstrument();
 		instrument1.instrumentId = 1;
 		instrument1.instrumentName = "Acoustic Guitar";
@@ -299,7 +299,88 @@ class RythmsExecutor {
 		rythms20.totalInstruments = 200;
 		rythms20.hasRepairService = true;
 		rythms20.musicInstrument = instrument20;
+		rythms20.getRythmsDetails(); */
+
+		MusicInstrument musicInstrument1 = new MusicInstrument(1, "Acoustic Guitar", "String", "Spruce Wood", 8500.0);
+		Rythms rythms1 = new Rythms(1, "Rythms Bangalore", "Bangalore", 300, true, musicInstrument1);
+		rythms1.getRythmsDetails();
+
+		MusicInstrument musicInstrument2 = new MusicInstrument(2, "Tabla", "Percussion", "Wood and Leather", 4500.0);
+		Rythms rythms2 = new Rythms(2, "Rythms Mumbai", "Mumbai", 250, true, musicInstrument2);
+		rythms2.getRythmsDetails();
+
+		MusicInstrument musicInstrument3 = new MusicInstrument(3, "Violin", "String", "Maple Wood", 12000.0);
+		Rythms rythms3 = new Rythms(3, "Rythms Delhi", "Delhi", 280, true, musicInstrument3);
+		rythms3.getRythmsDetails();
+
+		MusicInstrument musicInstrument4 = new MusicInstrument(4, "Flute", "Wind", "Bamboo", 2500.0);
+		Rythms rythms4 = new Rythms(4, "Rythms Chennai", "Chennai", 200, false, musicInstrument4);
+		rythms4.getRythmsDetails();
+
+		MusicInstrument musicInstrument5 = new MusicInstrument(5, "Electric Guitar", "String", "Mahogany", 25000.0);
+		Rythms rythms5 = new Rythms(5, "Rythms Hyderabad", "Hyderabad", 320, true, musicInstrument5);
+		rythms5.getRythmsDetails();
+
+		MusicInstrument musicInstrument6 = new MusicInstrument(6, "Mridangam", "Percussion", "Jackwood and Leather", 6000.0);
+		Rythms rythms6 = new Rythms(6, "Rythms Coimbatore", "Coimbatore", 180, true, musicInstrument6);
+		rythms6.getRythmsDetails();
+
+		MusicInstrument musicInstrument7 = new MusicInstrument(7, "Piano", "Keyboard", "Ebony and Ivory", 80000.0);
+		Rythms rythms7 = new Rythms(7, "Rythms Pune", "Pune", 150, true, musicInstrument7);
+		rythms7.getRythmsDetails();
+
+		MusicInstrument musicInstrument8 = new MusicInstrument(8, "Saxophone", "Wind", "Brass", 35000.0);
+		Rythms rythms8 = new Rythms(8, "Rythms Kolkata", "Kolkata", 160, false, musicInstrument8);
+		rythms8.getRythmsDetails();
+
+		MusicInstrument musicInstrument9 = new MusicInstrument(9, "Drum Kit", "Percussion", "Birch Wood", 45000.0);
+		Rythms rythms9 = new Rythms(9, "Rythms Ahmedabad", "Ahmedabad", 220, true, musicInstrument9);
+		rythms9.getRythmsDetails();
+
+		MusicInstrument musicInstrument10 = new MusicInstrument(10, "Sitar", "String", "Teak Wood", 15000.0);
+		Rythms rythms10 = new Rythms(10, "Rythms Lucknow", "Lucknow", 190, true, musicInstrument10);
+		rythms10.getRythmsDetails();
+
+		MusicInstrument musicInstrument11 = new MusicInstrument(11, "Harmonium", "Keyboard", "Teak Wood", 9000.0);
+		Rythms rythms11 = new Rythms(11, "Rythms Jaipur", "Jaipur", 170, true, musicInstrument11);
+		rythms11.getRythmsDetails();
+
+		MusicInstrument musicInstrument12 = new MusicInstrument(12, "Trumpet", "Brass", "Brass Metal", 18000.0);
+		Rythms rythms12 = new Rythms(12, "Rythms Chandigarh", "Chandigarh", 140, false, musicInstrument12);
+		rythms12.getRythmsDetails();
+
+		MusicInstrument musicInstrument13 = new MusicInstrument(13, "Veena", "String", "Jackwood", 20000.0);
+		Rythms rythms13 = new Rythms(13, "Rythms Mysore", "Mysore", 130, true, musicInstrument13);
+		rythms13.getRythmsDetails();
+
+		MusicInstrument musicInstrument14 = new MusicInstrument(14, "Bass Guitar", "String", "Alder Wood", 22000.0);
+		Rythms rythms14 = new Rythms(14, "Rythms Kochi", "Kochi", 210, true, musicInstrument14);
+		rythms14.getRythmsDetails();
+
+		MusicInstrument musicInstrument15 = new MusicInstrument(15, "Dholak", "Percussion", "Sheesham Wood", 3500.0);
+		Rythms rythms15 = new Rythms(15, "Rythms Indore", "Indore", 160, false, musicInstrument15);
+		rythms15.getRythmsDetails();
+
+		MusicInstrument musicInstrument16 = new MusicInstrument(16, "Ukulele", "String", "Koa Wood", 5500.0);
+		Rythms rythms16 = new Rythms(16, "Rythms Surat", "Surat", 145, true, musicInstrument16);
+		rythms16.getRythmsDetails();
+
+		MusicInstrument musicInstrument17 = new MusicInstrument(17, "Cello", "String", "Spruce and Maple", 60000.0);
+		Rythms rythms17 = new Rythms(17, "Rythms Nagpur", "Nagpur", 120, true, musicInstrument17);
+		rythms17.getRythmsDetails();
+
+		MusicInstrument musicInstrument18 = new MusicInstrument(18, "Shehnai", "Wind", "Rosewood", 7000.0);
+		Rythms rythms18 = new Rythms(18, "Rythms Varanasi", "Varanasi", 110, true, musicInstrument18);
+		rythms18.getRythmsDetails();
+
+		MusicInstrument musicInstrument19 = new MusicInstrument(19, "Mandolin", "String", "Spruce Wood", 11000.0);
+		Rythms rythms19 = new Rythms(19, "Rythms Bhopal", "Bhopal", 130, false, musicInstrument19);
+		rythms19.getRythmsDetails();
+
+		MusicInstrument musicInstrument20 = new MusicInstrument(20, "Synthesizer", "Electronic", "Plastic and Metal", 55000.0);
+		Rythms rythms20 = new Rythms(20, "Rythms Vizag", "Visakhapatnam", 200, true, musicInstrument20);
 		rythms20.getRythmsDetails();
+
 
 	}
 }

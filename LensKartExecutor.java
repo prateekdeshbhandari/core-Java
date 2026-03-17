@@ -1,6 +1,6 @@
 class LensKartExecutor {
 	public static void main(String[] args) {
-
+/*
 		Frame frame1 = new Frame();
 		frame1.frameId = 1;
 		frame1.frameName = "AirFlex Round";
@@ -299,7 +299,88 @@ class LensKartExecutor {
 		lensKart20.totalFrames = 200;
 		lensKart20.isOnlineAvailable = true;
 		lensKart20.frame = frame20;
+		lensKart20.getLensKartDetails(); */
+
+		Frame frame1 = new Frame(1, "AirFlex Round", "TR90", "Round", 1499.0);
+		LensKart lensKart1 = new LensKart(1, "LensKart Bangalore MG Road", "Bangalore", 500, true, frame1);
+		lensKart1.getLensKartDetails();
+
+		Frame frame2 = new Frame(2, "John Jacobs Classic", "Acetate", "Rectangle", 2999.0);
+		LensKart lensKart2 = new LensKart(2, "LensKart Mumbai Andheri", "Mumbai", 620, true, frame2);
+		lensKart2.getLensKartDetails();
+
+		Frame frame3 = new Frame(3, "Vincent Chase Wayfarer", "Metal", "Wayfarer", 1799.0);
+		LensKart lensKart3 = new LensKart(3, "LensKart Delhi Connaught Place", "Delhi", 480, true, frame3);
+		lensKart3.getLensKartDetails();
+
+		Frame frame4 = new Frame(4, "AirFlex Cat Eye", "TR90", "Cat Eye", 1599.0);
+		LensKart lensKart4 = new LensKart(4, "LensKart Hyderabad Banjara Hills", "Hyderabad", 550, true, frame4);
+		lensKart4.getLensKartDetails();
+
+		Frame frame5 = new Frame(5, "John Jacobs Aviator", "Stainless Steel", "Aviator", 3499.0);
+		LensKart lensKart5 = new LensKart(5, "LensKart Chennai Anna Nagar", "Chennai", 430, true, frame5);
+		lensKart5.getLensKartDetails();
+
+		Frame frame6 = new Frame(6, "Vincent Chase Oval", "Acetate", "Oval", 1999.0);
+		LensKart lensKart6 = new LensKart(6, "LensKart Pune FC Road", "Pune", 390, true, frame6);
+		lensKart6.getLensKartDetails();
+
+		Frame frame7 = new Frame(7, "AirFlex Hexagonal", "TR90", "Hexagonal", 1699.0);
+		LensKart lensKart7 = new LensKart(7, "LensKart Kolkata Park Street", "Kolkata", 410, false, frame7);
+		lensKart7.getLensKartDetails();
+
+		Frame frame8 = new Frame(8, "John Jacobs Rimless", "Titanium", "Rimless", 4999.0);
+		LensKart lensKart8 = new LensKart(8, "LensKart Ahmedabad CG Road", "Ahmedabad", 360, true, frame8);
+		lensKart8.getLensKartDetails();
+
+		Frame frame9 = new Frame(9, "Vincent Chase Square", "Acetate", "Square", 2199.0);
+		LensKart lensKart9 = new LensKart(9, "LensKart Jaipur MI Road", "Jaipur", 340, true, frame9);
+		lensKart9.getLensKartDetails();
+
+		Frame frame10 = new Frame(10, "AirFlex Sporty", "Nylon", "Sport Wrap", 1899.0);
+		LensKart lensKart10 = new LensKart(10, "LensKart Surat Vesu", "Surat", 300, true, frame10);
+		lensKart10.getLensKartDetails();
+
+		Frame frame11 = new Frame(11, "John Jacobs Pentagon", "Metal", "Pentagon", 3199.0);
+		LensKart lensKart11 = new LensKart(11, "LensKart Lucknow Hazratganj", "Lucknow", 280, true, frame11);
+		lensKart11.getLensKartDetails();
+
+		Frame frame12 = new Frame(12, "Vincent Chase Butterfly", "Acetate", "Butterfly", 2499.0);
+		LensKart lensKart12 = new LensKart(12, "LensKart Kochi MG Road", "Kochi", 320, false, frame12);
+		lensKart12.getLensKartDetails();
+
+		Frame frame13 = new Frame(13, "AirFlex Half Rim", "TR90", "Half Rim", 1399.0);
+		LensKart lensKart13 = new LensKart(13, "LensKart Chandigarh Sector 17", "Chandigarh", 260, true, frame13);
+		lensKart13.getLensKartDetails();
+
+		Frame frame14 = new Frame(14, "John Jacobs Clubmaster", "Stainless Steel", "Clubmaster", 3799.0);
+		LensKart lensKart14 = new LensKart(14, "LensKart Indore Vijay Nagar", "Indore", 290, true, frame14);
+		lensKart14.getLensKartDetails();
+
+		Frame frame15 = new Frame(15, "Vincent Chase Pilot", "Acetate", "Pilot", 2299.0);
+		LensKart lensKart15 = new LensKart(15, "LensKart Nagpur Sitabuldi", "Nagpur", 240, true, frame15);
+		lensKart15.getLensKartDetails();
+
+		Frame frame16 = new Frame(16, "AirFlex D-Frame", "TR90", "D-Frame", 1599.0);
+		LensKart lensKart16 = new LensKart(16, "LensKart Vizag MVP Colony", "Visakhapatnam", 270, true, frame16);
+		lensKart16.getLensKartDetails();
+
+		Frame frame17 = new Frame(17, "John Jacobs Shield", "Polycarbonate", "Shield", 4499.0);
+		LensKart lensKart17 = new LensKart(17, "LensKart Coimbatore RS Puram", "Coimbatore", 220, false, frame17);
+		lensKart17.getLensKartDetails();
+
+		Frame frame18 = new Frame(18, "Vincent Chase Geometric", "Metal", "Geometric", 2799.0);
+		LensKart lensKart18 = new LensKart(18, "LensKart Bhopal MP Nagar", "Bhopal", 250, true, frame18);
+		lensKart18.getLensKartDetails();
+
+		Frame frame19 = new Frame(19, "AirFlex Oversized", "TR90", "Oversized", 1999.0);
+		LensKart lensKart19 = new LensKart(19, "LensKart Mysore Sayyaji Rao Road", "Mysore", 230, true, frame19);
+		lensKart19.getLensKartDetails();
+
+		Frame frame20 = new Frame(20, "John Jacobs Browline", "Titanium", "Browline", 5499.0);
+		LensKart lensKart20 = new LensKart(20, "LensKart Goa Panaji", "Goa", 200, true, frame20);
 		lensKart20.getLensKartDetails();
+
 
 	}
 }
