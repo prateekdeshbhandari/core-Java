@@ -1,2 +1,1 @@
-# Xworkz-java
-This is my core Java works
+# x-works_java
