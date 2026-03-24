@@ -1,3 +1,0 @@
-class EmergencyWard extends Hospital{
-
-}
