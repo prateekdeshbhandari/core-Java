@@ -1,37 +1,39 @@
-class PhonepeExecutor {
-
+public class PhonepeExecutor {
     public static void main(String[] args) {
-
         Phonepe phonepe = new Phonepe();
-
-        phonepe.getInsurance("LIC");
-        phonepe.getInsurance("HDFC Life");
-        phonepe.getInsurance("ICICI Prudential");
-        phonepe.getInsurance("SBI Life");
-        phonepe.getInsurance("Max Life");
-        phonepe.getInsurance("Bajaj Allianz");
-        phonepe.getInsurance("Tata AIA");
-        phonepe.getInsurance("Aditya Birla Sun Life");
-        phonepe.getInsurance("Kotak Life");
-        phonepe.getInsurance("Reliance Nippon");
-        phonepe.getInsurance("PNB MetLife");
-        phonepe.getInsurance("Star Health");
-        phonepe.getInsurance("Care Health");
-        phonepe.getInsurance("Niva Bupa");
-        phonepe.getInsurance("HDFC ERGO");
-        phonepe.getInsurance("ICICI Lombard");
-        phonepe.getInsurance("Bajaj Finserv Health");
-        phonepe.getInsurance("Future Generali");
-        phonepe.getInsurance("Go Digit");
-        phonepe.getInsurance("Acko Insurance");
-        phonepe.getInsurance("Edelweiss Tokio");
-        phonepe.getInsurance("Universal Sompo");
-        phonepe.getInsurance("IFFCO Tokio");
-        phonepe.getInsurance("Shriram General");
-        phonepe.getInsurance("Raheja QBE");
-        phonepe.getInsurance("Liberty Insurance");
-        phonepe.getInsurance("Cholamandalam MS");
-
-        phonepe.printInsurance();
+        phonepe.addInsurance("Health Insurance");
+        phonepe.addInsurance("Life Insurance");
+        phonepe.addInsurance("Car Insurance");
+        phonepe.addInsurance("Bike Insurance");
+        phonepe.addInsurance("Home Insurance");
+        phonepe.addInsurance("Travel Insurance");
+        phonepe.addInsurance("Term Insurance");
+        phonepe.addInsurance("Fire Insurance");
+        phonepe.addInsurance("Marine Insurance");
+        phonepe.addInsurance("Crop Insurance");
+        phonepe.addInsurance("Personal Accident Insurance");
+        phonepe.addInsurance("Critical Illness Insurance");
+        phonepe.addInsurance("Child Insurance");
+        phonepe.addInsurance("Pension Insurance");
+        phonepe.addInsurance("Disability Insurance");
+        phonepe.addInsurance("Liability Insurance");
+        phonepe.addInsurance("Flood Insurance");
+        phonepe.addInsurance("Earthquake Insurance");
+        phonepe.addInsurance("Pet Insurance");
+        phonepe.addInsurance("Business Insurance");
+        phonepe.addInsurance("Group Health Insurance");
+        phonepe.addInsurance("Cancer Insurance");
+        phonepe.addInsurance("Dental Insurance");
+        phonepe.addInsurance("Vision Insurance");
+        phonepe.addInsurance("Student Insurance");
+        phonepe.addInsurance("Senior Citizen Insurance");
+        phonepe.addInsurance("Maternity Insurance");
+        phonepe.getInsuranceDetails();
+        int index = 4;
+        String insuranceByIndex = phonepe.getInsuranceByIndex(index);
+        System.out.println("Insurance at index " + index + " is: " + insuranceByIndex);
+        String insuranceName = "Travel Insurance";
+        int insuranceIndex = phonepe.getIndexByInsurance(insuranceName);
+        System.out.println("Index of " + insuranceName + " is: " + insuranceIndex);
     }
 }

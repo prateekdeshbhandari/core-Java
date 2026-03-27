@@ -1,21 +1,23 @@
-class ArchitectExecutor {
-
+public class ArchitectExecutor {
     public static void main(String[] args) {
-
         Architect architect = new Architect();
-
-        architect.getDesign("Modern Design");
-        architect.getDesign("Contemporary Design");
-        architect.getDesign("Minimalist Design");
-        architect.getDesign("Industrial Design");
-        architect.getDesign("Traditional Design");
-        architect.getDesign("Scandinavian Design");
-        architect.getDesign("Bohemian Design");
-        architect.getDesign("Rustic Design");
-        architect.getDesign("Art Deco Design");
-        architect.getDesign("Mid-Century Modern");
-        architect.getDesign("Eclectic Design");
-
-        architect.printDesigns();
+        architect.addInteriorDesign("Modern Minimalist");
+        architect.addInteriorDesign("Scandinavian");
+        architect.addInteriorDesign("Industrial");
+        architect.addInteriorDesign("Bohemian");
+        architect.addInteriorDesign("Contemporary");
+        architect.addInteriorDesign("Traditional");
+        architect.addInteriorDesign("Mediterranean");
+        architect.addInteriorDesign("Art Deco");
+        architect.addInteriorDesign("Rustic");
+        architect.addInteriorDesign("Coastal");
+        architect.addInteriorDesign("Mid Century Modern");
+        architect.getInteriorDesignDetails();
+        int index = 4;
+        String designByIndex = architect.getInteriorDesignByIndex(index);
+        System.out.println("Interior design at index " + index + " is: " + designByIndex);
+        String designName = "Industrial";
+        int designIndex = architect.getIndexByInteriorDesign(designName);
+        System.out.println("Index of " + designName + " is: " + designIndex);
     }
 }

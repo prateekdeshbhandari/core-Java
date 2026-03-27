@@ -1,25 +1,27 @@
-class RCBExecutor {
-
+public class RCBExecutor {
     public static void main(String[] args) {
-
         RCB rcb = new RCB();
-
-        rcb.getPlayer("Virat Kohli");
-        rcb.getPlayer("Faf du Plessis");
-        rcb.getPlayer("Glenn Maxwell");
-        rcb.getPlayer("Rajat Patidar");
-        rcb.getPlayer("Dinesh Karthik");
-        rcb.getPlayer("Anuj Rawat");
-        rcb.getPlayer("Mahipal Lomror");
-        rcb.getPlayer("Shahbaz Ahmed");
-        rcb.getPlayer("Wanindu Hasaranga");
-        rcb.getPlayer("Mohammed Siraj");
-        rcb.getPlayer("Harshal Patel");
-        rcb.getPlayer("Josh Hazlewood");
-        rcb.getPlayer("Reece Topley");
-        rcb.getPlayer("Karn Sharma");
-        rcb.getPlayer("Suyash Prabhudessai");
-
-        rcb.printPlayers();
+        rcb.addPlayer("Virat Kohli");
+        rcb.addPlayer("Faf du Plessis");
+        rcb.addPlayer("Glenn Maxwell");
+        rcb.addPlayer("Mohammed Siraj");
+        rcb.addPlayer("Dinesh Karthik");
+        rcb.addPlayer("Harshal Patel");
+        rcb.addPlayer("Wanindu Hasaranga");
+        rcb.addPlayer("Josh Hazlewood");
+        rcb.addPlayer("Rajat Patidar");
+        rcb.addPlayer("Anuj Rawat");
+        rcb.addPlayer("Shahbaz Ahmed");
+        rcb.addPlayer("David Willey");
+        rcb.addPlayer("Reece Topley");
+        rcb.addPlayer("Suyash Prabhudessai");
+        rcb.addPlayer("Karn Sharma");
+        rcb.getPlayerDetails();
+        int index = 0;
+        String playerByIndex = rcb.getPlayerByIndex(index);
+        System.out.println("Player at index " + index + " is: " + playerByIndex);
+        String playerName = "Glenn Maxwell";
+        int playerIndex = rcb.getIndexByPlayer(playerName);
+        System.out.println("Index of " + playerName + " is: " + playerIndex);
     }
 }

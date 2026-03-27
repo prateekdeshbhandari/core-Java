@@ -1,30 +1,32 @@
-class ElectricalShopExecutor {
-
+public class ElectricalShopExecutor {
     public static void main(String[] args) {
-
-        ElectricalShop shop = new ElectricalShop();
-
-        shop.getAppliance("Refrigerator");
-        shop.getAppliance("Washing Machine");
-        shop.getAppliance("Microwave Oven");
-        shop.getAppliance("Air Conditioner");
-        shop.getAppliance("Ceiling Fan");
-        shop.getAppliance("Mixer Grinder");
-        shop.getAppliance("Electric Kettle");
-        shop.getAppliance("Toaster");
-        shop.getAppliance("Induction Stove");
-        shop.getAppliance("Water Heater");
-        shop.getAppliance("Room Heater");
-        shop.getAppliance("Vacuum Cleaner");
-        shop.getAppliance("Iron Box");
-        shop.getAppliance("Air Cooler");
-        shop.getAppliance("Dishwasher");
-        shop.getAppliance("Coffee Maker");
-        shop.getAppliance("Juicer");
-        shop.getAppliance("Hair Dryer");
-        shop.getAppliance("Electric Stove");
-        shop.getAppliance("LED TV");
-
-        shop.printAppliances();
+        ElectricalShop electricalShop = new ElectricalShop();
+        electricalShop.addAppliance("Ceiling Fan");
+        electricalShop.addAppliance("Table Fan");
+        electricalShop.addAppliance("LED Bulb");
+        electricalShop.addAppliance("Tube Light");
+        electricalShop.addAppliance("Switch Board");
+        electricalShop.addAppliance("Extension Cord");
+        electricalShop.addAppliance("Voltage Stabilizer");
+        electricalShop.addAppliance("UPS");
+        electricalShop.addAppliance("Inverter");
+        electricalShop.addAppliance("Solar Panel");
+        electricalShop.addAppliance("Electric Meter");
+        electricalShop.addAppliance("Circuit Breaker");
+        electricalShop.addAppliance("Transformer");
+        electricalShop.addAppliance("Wire Cable");
+        electricalShop.addAppliance("Power Strip");
+        electricalShop.addAppliance("Exhaust Fan");
+        electricalShop.addAppliance("Dimmer Switch");
+        electricalShop.addAppliance("Smart Plug");
+        electricalShop.addAppliance("Motion Sensor");
+        electricalShop.addAppliance("Timer Switch");
+        electricalShop.getApplianceDetails();
+        int index = 2;
+        String applianceByIndex = electricalShop.getApplianceByIndex(index);
+        System.out.println("Appliance at index " + index + " is: " + applianceByIndex);
+        String applianceName = "Inverter";
+        int applianceIndex = electricalShop.getIndexByAppliance(applianceName);
+        System.out.println("Index of " + applianceName + " is: " + applianceIndex);
     }
 }

@@ -1,36 +1,38 @@
-class ECommerceExecutor {
-
+public class ECommerceExecutor {
     public static void main(String[] args) {
-
-        ECommerce ecommerce = new ECommerce();
-
-        ecommerce.getProduct("Laptop");
-        ecommerce.getProduct("Smartphone");
-        ecommerce.getProduct("Headphones");
-        ecommerce.getProduct("Smart Watch");
-        ecommerce.getProduct("Camera");
-        ecommerce.getProduct("Tablet");
-        ecommerce.getProduct("Keyboard");
-        ecommerce.getProduct("Mouse");
-        ecommerce.getProduct("Monitor");
-        ecommerce.getProduct("Printer");
-        ecommerce.getProduct("Speaker");
-        ecommerce.getProduct("Power Bank");
-        ecommerce.getProduct("Charger");
-        ecommerce.getProduct("USB Cable");
-        ecommerce.getProduct("Hard Disk");
-        ecommerce.getProduct("SSD");
-        ecommerce.getProduct("Router");
-        ecommerce.getProduct("Modem");
-        ecommerce.getProduct("Projector");
-        ecommerce.getProduct("Microphone");
-        ecommerce.getProduct("Gaming Console");
-        ecommerce.getProduct("VR Headset");
-        ecommerce.getProduct("Smart TV");
-        ecommerce.getProduct("Drone");
-        ecommerce.getProduct("Fitness Band");
-        ecommerce.getProduct("Bluetooth Adapter");
-
-        ecommerce.printProducts();
+        ECommerce eCommerce = new ECommerce();
+        eCommerce.addProduct("Laptop");
+        eCommerce.addProduct("Mobile Phone");
+        eCommerce.addProduct("Headphones");
+        eCommerce.addProduct("Smartwatch");
+        eCommerce.addProduct("Tablet");
+        eCommerce.addProduct("Keyboard");
+        eCommerce.addProduct("Mouse");
+        eCommerce.addProduct("Monitor");
+        eCommerce.addProduct("Printer");
+        eCommerce.addProduct("Camera");
+        eCommerce.addProduct("Speaker");
+        eCommerce.addProduct("TV");
+        eCommerce.addProduct("Refrigerator");
+        eCommerce.addProduct("Washing Machine");
+        eCommerce.addProduct("Air Conditioner");
+        eCommerce.addProduct("Microwave");
+        eCommerce.addProduct("Trimmer");
+        eCommerce.addProduct("Iron Box");
+        eCommerce.addProduct("Vacuum Cleaner");
+        eCommerce.addProduct("Water Purifier");
+        eCommerce.addProduct("Electric Kettle");
+        eCommerce.addProduct("Mixer Grinder");
+        eCommerce.addProduct("Toaster");
+        eCommerce.addProduct("Fan");
+        eCommerce.addProduct("Air Purifier");
+        eCommerce.addProduct("Juicer");
+        eCommerce.getProductDetails();
+        int index = 7;
+        String productByIndex = eCommerce.getProductByIndex(index);
+        System.out.println("Product at index " + index + " is: " + productByIndex);
+        String productName = "Camera";
+        int productIndex = eCommerce.getIndexByProduct(productName);
+        System.out.println("Index of " + productName + " is: " + productIndex);
     }
 }

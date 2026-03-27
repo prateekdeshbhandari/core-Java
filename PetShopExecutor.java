@@ -1,30 +1,32 @@
-class PetShopExecutor {
-
+public class PetShopExecutor {
     public static void main(String[] args) {
-
-        PetShop shop = new PetShop();
-
-        shop.getAccessory("Dog Collar");
-        shop.getAccessory("Cat Litter Box");
-        shop.getAccessory("Pet Food Bowl");
-        shop.getAccessory("Aquarium Tank");
-        shop.getAccessory("Bird Cage");
-        shop.getAccessory("Pet Bed");
-        shop.getAccessory("Dog Leash");
-        shop.getAccessory("Cat Scratcher");
-        shop.getAccessory("Fish Food");
-        shop.getAccessory("Pet Shampoo");
-        shop.getAccessory("Pet Toys");
-        shop.getAccessory("Pet Carrier");
-        shop.getAccessory("Dog Harness");
-        shop.getAccessory("Cat Tree");
-        shop.getAccessory("Pet Blanket");
-        shop.getAccessory("Water Dispenser");
-        shop.getAccessory("Grooming Kit");
-        shop.getAccessory("Pet Clothes");
-        shop.getAccessory("Chew Toys");
-        shop.getAccessory("Training Pads");
-
-        shop.printAccessories();
+        PetShop petShop = new PetShop();
+        petShop.addAccessory("Dog Collar");
+        petShop.addAccessory("Leash");
+        petShop.addAccessory("Pet Bed");
+        petShop.addAccessory("Food Bowl");
+        petShop.addAccessory("Water Bowl");
+        petShop.addAccessory("Pet Cage");
+        petShop.addAccessory("Scratching Post");
+        petShop.addAccessory("Pet Toys");
+        petShop.addAccessory("Grooming Brush");
+        petShop.addAccessory("Pet Shampoo");
+        petShop.addAccessory("Nail Clipper");
+        petShop.addAccessory("Pet Carrier");
+        petShop.addAccessory("Litter Box");
+        petShop.addAccessory("Pet Harness");
+        petShop.addAccessory("Chew Toys");
+        petShop.addAccessory("Pet Blanket");
+        petShop.addAccessory("Aquarium");
+        petShop.addAccessory("Bird Cage");
+        petShop.addAccessory("Pet Stroller");
+        petShop.addAccessory("ID Tag");
+        petShop.getAccessoryDetails();
+        int index = 6;
+        String accessoryByIndex = petShop.getAccessoryByIndex(index);
+        System.out.println("Accessory at index " + index + " is: " + accessoryByIndex);
+        String accessoryName = "Nail Clipper";
+        int accessoryIndex = petShop.getIndexByAccessory(accessoryName);
+        System.out.println("Index of " + accessoryName + " is: " + accessoryIndex);
     }
 }

@@ -1,40 +1,42 @@
-class AirAsiaExecutor {
-
+public class AirAsiaExecutor {
     public static void main(String[] args) {
-
-        AirAsia air = new AirAsia();
-
-        air.getPassenger("Rahul");
-        air.getPassenger("Amit");
-        air.getPassenger("Priya");
-        air.getPassenger("Sneha");
-        air.getPassenger("Ravi");
-        air.getPassenger("Anjali");
-        air.getPassenger("Kiran");
-        air.getPassenger("Pooja");
-        air.getPassenger("Arjun");
-        air.getPassenger("Neha");
-        air.getPassenger("Vikas");
-        air.getPassenger("Meena");
-        air.getPassenger("Suresh");
-        air.getPassenger("Deepa");
-        air.getPassenger("Ramesh");
-        air.getPassenger("Kavita");
-        air.getPassenger("Manoj");
-        air.getPassenger("Divya");
-        air.getPassenger("Nikhil");
-        air.getPassenger("Swati");
-        air.getPassenger("Harish");
-        air.getPassenger("Asha");
-        air.getPassenger("Varun");
-        air.getPassenger("Rekha");
-        air.getPassenger("Gaurav");
-        air.getPassenger("Lakshmi");
-        air.getPassenger("Ajay");
-        air.getPassenger("Shreya");
-        air.getPassenger("Vivek");
-        air.getPassenger("Tanvi");
-
-        air.printPassengers();
+        AirAsia airAsia = new AirAsia();
+        airAsia.addPassenger("Ravi Kumar");
+        airAsia.addPassenger("Priya Sharma");
+        airAsia.addPassenger("Arjun Mehta");
+        airAsia.addPassenger("Sneha Patel");
+        airAsia.addPassenger("Rahul Singh");
+        airAsia.addPassenger("Deepa Nair");
+        airAsia.addPassenger("Kiran Rao");
+        airAsia.addPassenger("Anjali Verma");
+        airAsia.addPassenger("Suresh Babu");
+        airAsia.addPassenger("Pooja Reddy");
+        airAsia.addPassenger("Vijay Kumar");
+        airAsia.addPassenger("Meena Iyer");
+        airAsia.addPassenger("Anand Joshi");
+        airAsia.addPassenger("Kavitha Menon");
+        airAsia.addPassenger("Ramesh Gupta");
+        airAsia.addPassenger("Divya Pillai");
+        airAsia.addPassenger("Arun Tiwari");
+        airAsia.addPassenger("Sunita Yadav");
+        airAsia.addPassenger("Manoj Pandey");
+        airAsia.addPassenger("Latha Krishnan");
+        airAsia.addPassenger("Ganesh Bhat");
+        airAsia.addPassenger("Nisha Chawla");
+        airAsia.addPassenger("Praveen Nambiar");
+        airAsia.addPassenger("Swathi Rajan");
+        airAsia.addPassenger("Harish Shetty");
+        airAsia.addPassenger("Uma Sundaram");
+        airAsia.addPassenger("Dinesh Choudhary");
+        airAsia.addPassenger("Rekha Bansal");
+        airAsia.addPassenger("Santosh Mishra");
+        airAsia.addPassenger("Padma Venkat");
+        airAsia.getPassengerDetails();
+        int index = 5;
+        String passengerByIndex = airAsia.getPassengerByIndex(index);
+        System.out.println("Passenger at index " + index + " is: " + passengerByIndex);
+        String passengerName = "Kiran Rao";
+        int passengerIndex = airAsia.getIndexByPassenger(passengerName);
+        System.out.println("Index of " + passengerName + " is: " + passengerIndex);
     }
 }

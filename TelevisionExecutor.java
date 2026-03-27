@@ -1,27 +1,29 @@
-class TelevisionExecutor {
-
+public class TelevisionExecutor {
     public static void main(String[] args) {
-
-        Television tv = new Television();
-
-        tv.getChannel("Star Plus");
-        tv.getChannel("Zee TV");
-        tv.getChannel("Colors");
-        tv.getChannel("Sony TV");
-        tv.getChannel("Sun TV");
-        tv.getChannel("Star Vijay");
-        tv.getChannel("ETV Telugu");
-        tv.getChannel("Asianet");
-        tv.getChannel("DD National");
-        tv.getChannel("Discovery Channel");
-        tv.getChannel("National Geographic");
-        tv.getChannel("Animal Planet");
-        tv.getChannel("Cartoon Network");
-        tv.getChannel("Pogo");
-        tv.getChannel("Nickelodeon");
-        tv.getChannel("History TV18");
-        tv.getChannel("CNN News");
-
-        tv.printChannels();
+        Television television = new Television();
+        television.addChannel("Star Plus");
+        television.addChannel("Sony TV");
+        television.addChannel("Zee TV");
+        television.addChannel("Colors TV");
+        television.addChannel("Sun TV");
+        television.addChannel("Vijay TV");
+        television.addChannel("DD National");
+        television.addChannel("News18");
+        television.addChannel("NDTV");
+        television.addChannel("Aaj Tak");
+        television.addChannel("Republic TV");
+        television.addChannel("ESPN");
+        television.addChannel("Star Sports");
+        television.addChannel("Discovery");
+        television.addChannel("National Geographic");
+        television.addChannel("Cartoon Network");
+        television.addChannel("Pogo");
+        television.getChannelDetails();
+        int index = 6;
+        String channelByIndex = television.getChannelByIndex(index);
+        System.out.println("Channel at index " + index + " is: " + channelByIndex);
+        String channelName = "ESPN";
+        int channelIndex = television.getIndexByChannel(channelName);
+        System.out.println("Index of " + channelName + " is: " + channelIndex);
     }
 }

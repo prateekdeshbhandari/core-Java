@@ -1,27 +1,29 @@
-class UniverseExecutor {
-
+public class UniverseExecutor {
     public static void main(String[] args) {
-
         Universe universe = new Universe();
-
-        universe.getGalaxy("Milky Way");
-        universe.getGalaxy("Andromeda");
-        universe.getGalaxy("Triangulum");
-        universe.getGalaxy("Whirlpool");
-        universe.getGalaxy("Sombrero");
-        universe.getGalaxy("Pinwheel");
-        universe.getGalaxy("Cartwheel");
-        universe.getGalaxy("Black Eye Galaxy");
-        universe.getGalaxy("Cigar Galaxy");
-        universe.getGalaxy("Sunflower Galaxy");
-        universe.getGalaxy("Messier 87");
-        universe.getGalaxy("Centaurus A");
-        universe.getGalaxy("NGC 1300");
-        universe.getGalaxy("NGC 6744");
-        universe.getGalaxy("IC 1101");
-        universe.getGalaxy("Hoag's Object");
-        universe.getGalaxy("Large Magellanic Cloud");
-
-        universe.printGalaxies();
+        universe.addGalaxy("Milky Way");
+        universe.addGalaxy("Andromeda");
+        universe.addGalaxy("Triangulum");
+        universe.addGalaxy("Whirlpool");
+        universe.addGalaxy("Sombrero");
+        universe.addGalaxy("Pinwheel");
+        universe.addGalaxy("Cartwheel");
+        universe.addGalaxy("Black Eye");
+        universe.addGalaxy("Cigar Galaxy");
+        universe.addGalaxy("Sunflower Galaxy");
+        universe.addGalaxy("Tadpole Galaxy");
+        universe.addGalaxy("Antennae Galaxies");
+        universe.addGalaxy("Large Magellanic Cloud");
+        universe.addGalaxy("Small Magellanic Cloud");
+        universe.addGalaxy("Centaurus A");
+        universe.addGalaxy("NGC 1300");
+        universe.addGalaxy("Messier 87");
+        universe.getGalaxyDetails();
+        int index = 1;
+        String galaxyByIndex = universe.getGalaxyByIndex(index);
+        System.out.println("Galaxy at index " + index + " is: " + galaxyByIndex);
+        String galaxyName = "Sombrero";
+        int galaxyIndex = universe.getIndexByGalaxy(galaxyName);
+        System.out.println("Index of " + galaxyName + " is: " + galaxyIndex);
     }
 }

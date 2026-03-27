@@ -1,26 +1,28 @@
-class GymExecutor {
-
+public class GymExecutor {
     public static void main(String[] args) {
-
         Gym gym = new Gym();
-
-        gym.getEquipment("Treadmill");
-        gym.getEquipment("Dumbbells");
-        gym.getEquipment("Barbell");
-        gym.getEquipment("Bench Press");
-        gym.getEquipment("Leg Press");
-        gym.getEquipment("Pull Up Bar");
-        gym.getEquipment("Elliptical");
-        gym.getEquipment("Stationary Bike");
-        gym.getEquipment("Cable Machine");
-        gym.getEquipment("Smith Machine");
-        gym.getEquipment("Kettlebell");
-        gym.getEquipment("Resistance Bands");
-        gym.getEquipment("Rowing Machine");
-        gym.getEquipment("Stepper");
-        gym.getEquipment("Ab Roller");
-        gym.getEquipment("Medicine Ball");
-
-        gym.printEquipments();
+        gym.addEquipment("Treadmill");
+        gym.addEquipment("Dumbbells");
+        gym.addEquipment("Barbell");
+        gym.addEquipment("Bench Press");
+        gym.addEquipment("Pull Up Bar");
+        gym.addEquipment("Rowing Machine");
+        gym.addEquipment("Elliptical");
+        gym.addEquipment("Leg Press");
+        gym.addEquipment("Cable Machine");
+        gym.addEquipment("Kettlebell");
+        gym.addEquipment("Smith Machine");
+        gym.addEquipment("Battle Ropes");
+        gym.addEquipment("Resistance Bands");
+        gym.addEquipment("Foam Roller");
+        gym.addEquipment("Ab Roller");
+        gym.addEquipment("Spin Bike");
+        gym.getEquipmentDetails();
+        int index = 1;
+        String equipmentByIndex = gym.getEquipmentByIndex(index);
+        System.out.println("Equipment at index " + index + " is: " + equipmentByIndex);
+        String equipmentName = "Kettlebell";
+        int equipmentIndex = gym.getIndexByEquipment(equipmentName);
+        System.out.println("Index of " + equipmentName + " is: " + equipmentIndex);
     }
 }
